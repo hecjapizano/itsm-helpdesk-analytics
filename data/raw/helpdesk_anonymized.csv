@@ -1,0 +1,953 @@
+Ticket_ID,Solicitante_ID,Etiquetas_Tecnicas,Longitud_Descripcion,Vencimiento Solicitud,Prioridad Solicitud,Estado Solicitud,Fecha Vencimiento Solicitud,Fecha Radicación Solicitud,Vía Solicitud,Grupo Solicitud,Responsable_ID
+TKT-0001,USRF1DFD803,accesos_permisos; hardware_pc; instalacion_software,172,Solucionada,Media,Cerrada,2024-07-29 15:14:30,2024-07-29 07:58:56,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0002,USR397F746E,ingreso; correo_outlook; hardware_pc,1212,Cerrada fuera de plazo,Alta,Cerrada,2024-11-20 18:45:48,2024-11-14 11:34:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0003,USR65705620,instalacion_software,77,Solucionada,Media,Cerrada,2025-03-27 08:20:30,2025-03-26 10:38:08,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0004,USR0130B0CA,ingreso; vpn; red_wifi; acceso_remoto; contrasena_desbloqueo; correo_outlook; hardware_pc; instalacion_software,814,Cerrada fuera de plazo,Baja,Cerrada,2024-09-02 04:47:31,2024-08-30 08:45:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0005,USRDDF063D9,backup; instalacion_software,203,Solucionada,Media,Cerrada,2024-11-28 18:31:43,2024-11-27 10:14:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0006,USRAC50BFDB,software_analisis; hardware_pc; instalacion_software,150,Solucionada,Baja,Cerrada,2024-07-10 10:57:27,2024-07-09 11:19:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0007,USRC83C388C,microsoft_365,128,Solucionada,Media,Cerrada,2025-03-27 10:19:10,2025-03-26 09:21:03,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0008,USRA84AB316,ingreso; mfa_authenticator; onedrive_sharepoint,296,Solucionada,Alta,Cerrada,2024-06-18 07:18:37,2024-06-17 10:17:52,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0009,USR52F53F6E,software_analisis,187,Cerrada fuera de plazo,Baja,Cerrada,2025-01-08 17:34:59,2025-01-04 07:40:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0010,USR59D799B0,accesos_permisos; correo_outlook,591,Solucionada,Critica,Cerrada,2025-03-11 16:17:59,2025-03-11 14:18:52,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0011,USRC83C388C,perifericos; prestamo_equipo,182,Solucionada,Baja,Cerrada,2025-01-09 12:27:32,2025-01-08 09:07:53,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0012,USR5167C3AF,contrasena_desbloqueo; microsoft_365; onedrive_sharepoint; hardware_pc; instalacion_software; herramientas_generales,998,Cerrada fuera de plazo,Media,Cerrada,2024-10-16 11:40:18,2024-10-14 11:32:07,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0013,USRAD4A6C5C,accesos_permisos; correo_outlook,338,Cerrada fuera de plazo,Media,Cerrada,2024-09-19 21:41:28,2024-09-13 10:56:52,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0014,USR55DE8B31,instalacion_software,82,Solucionada,Baja,Cerrada,2024-10-28 14:29:55,2024-10-24 11:50:21,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0015,USR688C913D,correo_outlook; instalacion_software,214,Solucionada,Media,Cerrada,2025-05-14 10:34:16,2025-05-13 12:38:59,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0016,USR16B9C520,instalacion_software,138,Vencida,Media,Nueva,2025-05-23 15:28:12,2025-05-23 08:22:59,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0017,USRD35CBD29,software_analisis; correo_outlook; hardware_pc; licenciamiento,225,Solucionada,Baja,Cerrada,2024-09-18 12:48:20,2024-09-17 09:13:24,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0018,USRDF826D73,hardware_pc; instalacion_software; herramientas_generales,187,Solucionada,Baja,Cerrada,2024-10-17 08:50:22,2024-10-16 11:17:35,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0019,USR9CBE6B3D,hardware_pc; prestamo_equipo,115,Solucionada,Media,Cerrada,2024-11-21 10:48:40,2024-11-19 09:25:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0020,USR9381C4EE,accesos_permisos,217,Solucionada,Media,Cerrada,2024-05-24 15:45:04,2024-05-23 16:44:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0021,USR4D1DDF79,accesos_permisos; software_analisis; instalacion_software,118,Solucionada,Baja,Cerrada,2024-08-06 12:33:25,2024-08-05 15:00:49,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0022,USRFAD72010,correo_outlook; instalacion_software,511,Cerrada fuera de plazo,Critica,Cerrada,2024-12-09 18:39:48,2024-11-29 15:46:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0023,USR908551CC,microsoft_365; hardware_pc,410,Cerrada fuera de plazo,Critica,Cerrada,2024-07-24 13:21:56,2024-07-18 09:53:29,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0024,USR5874E365,contrasena_desbloqueo; hardware_pc,27,Solucionada,Media,Cerrada,2025-03-14 07:17:26,2025-03-13 09:49:11,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0025,USR16B9C520,instalacion_software,45,Solucionada,Media,Cerrada,2025-05-19 13:21:18,2025-05-16 10:06:09,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0026,USR3ADC03F0,correo_outlook; hardware_pc; instalacion_software,95,Solucionada,Baja,Cerrada,2024-08-05 06:07:56,2024-08-02 10:12:45,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0027,USR385DC8CE,accesos_permisos; correo_outlook; hardware_pc; instalacion_software,265,Solucionada,Baja,Cerrada,2024-07-08 00:55:21,2024-06-24 08:56:21,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0028,USRF3276A80,accesos_permisos; correo_outlook,79,Solucionada,Critica,Cerrada,2024-12-18 10:55:36,2024-12-17 17:24:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0029,USR4A0BAF25,hardware_pc,18,Solucionada,Alta,Cerrada,2024-11-06 23:13:41,2024-10-28 15:51:44,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0030,USR223C5493,mfa_authenticator,41,Solucionada,Alta,Cerrada,2024-07-10 16:57:13,2024-07-10 09:17:11,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0031,USRDF826D73,hardware_pc; seguridad_intune,226,Solucionada,Media,Cerrada,2025-02-28 15:45:48,2025-02-26 12:30:39,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0032,USR1A2E5273,correo_outlook,418,Solucionada,Critica,Cerrada,2025-03-20 07:37:52,2025-03-19 16:50:09,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0033,USR3C35D777,correo_outlook,282,Cerrada fuera de plazo,Critica,Cerrada,2024-05-23 17:00:11,2024-05-23 11:14:11,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0034,USR06692223,accesos_permisos,209,Solucionada,Media,Cerrada,2025-04-07 21:55:46,2025-04-02 15:48:18,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0035,USR03CB39D9,reportes_regulatorios; instalacion_software,115,Solucionada,Media,Cerrada,2025-02-06 08:18:20,2025-02-05 11:35:53,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0036,USR45B329B2,perifericos; prestamo_equipo,160,Solucionada,Baja,Cerrada,2024-06-20 18:45:27,2024-06-19 08:15:59,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0037,USR898E48EE,hardware_pc,220,Solucionada,Media,Cerrada,2025-05-03 14:19:48,2025-04-18 14:25:29,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0038,USRA9483903,vpn; accesos_permisos,48,Solucionada,Media,Cerrada,2025-04-21 19:10:47,2025-04-17 09:53:15,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0039,USR3ADC03F0,mfa_authenticator; accesos_permisos,157,Solucionada,Alta,Cerrada,2024-08-05 12:56:09,2024-08-02 17:09:57,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0040,USR385DC8CE,instalacion_software; herramientas_generales,445,Solucionada,Baja,Cerrada,2024-06-13 18:54:24,2024-06-12 14:33:51,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0041,USRD2F38FF9,mfa_authenticator; contrasena_desbloqueo; correo_outlook,263,Solucionada,Media,Cerrada,2024-09-06 15:52:48,2024-09-03 11:12:37,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0042,USR935C4D59,reportes_regulatorios; instalacion_software,186,Solucionada,Media,Cerrada,2024-10-23 17:00:59,2024-10-23 09:14:51,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0043,USR03CB39D9,ingreso; vpn; accesos_permisos,114,Solucionada,Media,Cerrada,2024-10-15 07:26:40,2024-10-14 10:43:14,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0044,USR51CD77F8,reportes_regulatorios; instalacion_software,119,Solucionada,Media,Cerrada,2025-04-17 16:58:00,2025-04-17 09:20:31,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0045,USRD2AA17D4,correo_outlook,256,Solucionada,Media,Cerrada,2024-08-05 15:42:45,2024-08-05 07:50:45,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0046,USRCA08CA52,software_analisis; instalacion_software; licenciamiento,126,Solucionada,Alta,Cerrada,2024-06-18 05:32:59,2024-06-14 09:09:39,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0047,USRABC69EA4,vpn; erp_corporativo; correo_outlook; hardware_pc; instalacion_software,426,Solucionada,Baja,Cerrada,2025-03-26 11:08:01,2025-03-20 17:12:49,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0048,USRDF916E79,contrasena_desbloqueo; hardware_pc,258,Solucionada,Media,Cerrada,2025-05-07 09:22:08,2025-05-06 11:33:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0049,USRF15F7532,perifericos; prestamo_equipo,128,Solucionada,Media,Cerrada,2024-12-04 17:48:01,2024-12-03 15:57:01,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0050,USR484B1AFE,correo_outlook; hardware_pc; perifericos,209,Cerrada fuera de plazo,Media,Cerrada,2025-04-02 10:03:51,2025-04-01 15:49:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0051,USR9CE5AA45,hardware_pc,292,Solucionada,Baja,Cerrada,2025-01-02 10:11:59,2024-12-31 14:20:29,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0052,USR028AEEBA,onedrive_sharepoint,104,Solucionada,Media,Cerrada,2024-07-16 19:10:20,2024-07-09 17:30:04,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0053,USRA00338C8,mfa_authenticator,37,Solucionada,Media,Cerrada,2024-12-05 11:54:35,2024-12-04 14:43:49,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0054,USR617413E9,accesos_permisos; onedrive_sharepoint; hardware_pc; instalacion_software,240,Solucionada,Media,Cerrada,2024-12-16 09:22:58,2024-12-12 14:59:15,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0055,USR1A3276DF,vpn,76,Solucionada,Media,Cerrada,2024-09-10 13:13:24,2024-09-09 15:12:29,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0056,USR28FAA92B,correo_outlook; instalacion_software,55,Solucionada,Media,Cerrada,2025-04-23 13:12:33,2025-04-22 16:25:55,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0057,USRCE5DE37D,ingreso; mfa_authenticator; accesos_permisos,161,Solucionada,Alta,Cerrada,2024-05-27 13:30:22,2024-05-24 11:52:26,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0058,USR25C26ED9,contrasena_desbloqueo; hardware_pc,255,Solucionada,Media,Cerrada,2024-05-23 15:42:51,2024-05-23 08:48:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0059,USRA9483903,vpn; accesos_permisos,91,Solucionada,Media,Cerrada,2024-07-02 08:36:27,2024-07-01 09:50:43,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0060,USRDAB37926,instalacion_software; herramientas_generales,191,Solucionada,Media,Cerrada,2024-12-20 11:04:09,2024-12-19 15:13:10,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0061,USR2CA7E11F,microsoft_365,28,Solucionada,Media,Cerrada,2025-01-09 17:02:36,2025-01-09 09:41:37,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0062,USRB9B7796B,accesos_permisos; software_analisis; instalacion_software; licenciamiento; herramientas_generales,1053,Cerrada fuera de plazo,Baja,Cerrada,2024-06-20 09:33:01,2024-06-19 10:13:11,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0063,USRE39DDDAC,accesos_permisos; microsoft_365,19,Solucionada,Alta,Cerrada,2024-07-10 14:47:30,2024-07-09 17:10:10,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0064,USR85DFFE97,vpn; accesos_permisos,375,Solucionada,Media,Cerrada,2024-09-16 15:35:58,2024-09-16 08:04:15,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0065,USR6BCD10DE,onedrive_sharepoint,85,Solucionada,Media,Cerrada,2024-05-24 12:34:12,2024-05-23 15:41:25,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0066,USR967334BE,reportes_regulatorios; instalacion_software,30,Solucionada,Baja,Cerrada,2025-01-06 09:36:55,2025-01-03 10:10:31,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0067,USR4905D3D2,microsoft_365; hardware_pc,161,Solucionada,Media,Cerrada,2024-09-10 16:09:52,2024-09-10 08:26:34,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0068,USRFA431154,software_analisis; instalacion_software,77,Solucionada,Alta,Cerrada,2024-07-17 10:33:13,2024-07-16 09:38:26,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0069,USR7FB79F03,correo_outlook,90,Solucionada,Critica,Cerrada,2024-09-27 17:18:57,2024-09-26 19:15:45,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0070,USRD8E69BB9,accesos_permisos; onedrive_sharepoint; hardware_pc,296,Solucionada,Media,Cerrada,2024-07-22 12:48:13,2024-07-19 09:19:07,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0071,USR4F048D48,red_wifi; erp_corporativo,58,Solucionada,Baja,Cerrada,2024-12-06 13:37:32,2024-12-05 16:35:13,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0072,USR68C2938E,reportes_regulatorios; instalacion_software,185,Solucionada,Baja,Cerrada,2024-07-25 14:49:52,2024-07-24 16:40:14,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0073,USRAE15BDE5,vpn; contrasena_desbloqueo,330,Solucionada,Media,Cerrada,2024-06-12 10:19:26,2024-06-11 09:43:06,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0074,USR9151E9B1,hardware_pc; instalacion_software,162,Solucionada,Baja,Cerrada,2024-06-13 10:40:36,2024-06-12 15:08:35,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0075,USR4B88CAEB,vpn; contrasena_desbloqueo; instalacion_software,294,Solucionada,Media,Cerrada,2024-06-20 15:45:07,2024-06-19 16:27:21,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0076,USRD7BA54A1,acceso_remoto; accesos_permisos,124,Solucionada,Alta,Cerrada,2024-07-31 10:53:20,2024-07-29 17:35:54,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0077,USRF14AEB04,perifericos; prestamo_equipo,123,Solucionada,Baja,Cerrada,2024-08-14 16:19:23,2024-08-13 08:51:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0078,USRA28AA913,instalacion_software,71,Cerrada fuera de plazo,Baja,Cerrada,2024-12-20 11:15:21,2024-12-18 15:23:24,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0079,USR21B0C9E9,perifericos; prestamo_equipo,95,Solucionada,Baja,Cerrada,2024-11-22 14:47:41,2024-11-20 07:38:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0080,USRA2C4FD7E,vpn; instalacion_software,290,Cerrada fuera de plazo,Media,Cerrada,2025-04-10 12:07:23,2025-04-09 15:17:23,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0081,USRF230E283,instalacion_software; herramientas_generales,369,Solucionada,Baja,Cerrada,2024-09-12 13:46:41,2024-09-11 18:38:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0082,USR89E2276D,vpn; red_wifi,103,Solucionada,Media,Cerrada,2024-07-15 12:14:46,2024-07-12 12:24:12,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0083,USR69E792EA,onedrive_sharepoint,192,Solucionada,Media,Cerrada,2024-08-13 19:45:06,2024-08-10 09:49:31,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0084,USR4BCEB648,hardware_pc; instalacion_software,84,Solucionada,Baja,Cerrada,2025-01-03 12:27:03,2025-01-01 15:52:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0085,USRA84AB316,red_wifi; erp_corporativo,286,Solucionada,Alta,Cerrada,2025-03-26 16:11:43,2025-03-26 12:27:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0086,USR31381FF4,contrasena_desbloqueo,135,Solucionada,Media,Cerrada,2025-03-18 15:28:58,2025-03-18 08:24:46,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0087,USR5FEB6FD7,perifericos,290,Solucionada,Baja,Cerrada,2024-10-02 04:16:37,2024-09-12 16:59:13,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0088,USR908551CC,hardware_pc; perifericos,382,Cerrada fuera de plazo,Media,Cerrada,2025-04-25 09:51:53,2025-04-18 16:18:48,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0089,USR000F8B44,backup; correo_outlook; onedrive_sharepoint,214,Cerrada fuera de plazo,Alta,Cerrada,2024-08-02 03:24:33,2024-07-25 09:54:23,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0090,USR06692223,instalacion_software,156,Solucionada,Media,Cerrada,2025-04-14 11:55:58,2025-04-11 14:40:14,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0091,USRE22B42BF,mfa_authenticator; contrasena_desbloqueo,98,Solucionada,Alta,Cerrada,2024-07-22 11:25:53,2024-07-19 12:43:55,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0092,USR2D9AFDC0,vpn; red_wifi,131,Solucionada,Media,Cerrada,2024-09-02 16:16:50,2024-09-02 08:28:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0093,USR3BCC97D7,hardware_pc,74,Cerrada fuera de plazo,Media,Cerrada,2024-08-08 10:51:47,2024-08-07 11:30:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0094,USR36069AFE,vpn; accesos_permisos,163,Solucionada,Media,Cerrada,2024-09-04 10:07:05,2024-09-03 12:15:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0095,USRAD4A6C5C,instalacion_software,990,Solucionada,Critica,Cerrada,2024-07-29 15:31:43,2024-07-24 09:44:49,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0096,USR14DA1E53,software_analisis,156,Solucionada,Media,Cerrada,2025-05-21 15:36:50,2025-05-21 09:33:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0097,USR5F1FC323,reportes_regulatorios; instalacion_software,266,Solucionada,Media,Cerrada,2025-03-25 16:23:46,2025-03-25 08:23:21,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0098,USR13EDE783,vpn; accesos_permisos,217,Solucionada,Media,Cerrada,2024-07-08 17:07:34,2024-07-08 09:09:43,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0099,USRFC2D6CA0,instalacion_software,59,Solucionada,Media,Cerrada,2024-05-27 06:24:34,2024-05-24 14:47:35,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0100,USR5FEB6FD7,correo_outlook,277,Solucionada,Critica,Cerrada,2024-05-31 16:30:28,2024-05-31 10:01:26,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0101,USR3303E528,reportes_regulatorios; instalacion_software,84,Solucionada,Media,Cerrada,2024-12-11 17:02:16,2024-12-11 09:04:12,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0102,USRC4E5F70B,reportes_regulatorios; instalacion_software,79,Solucionada,Baja,Cerrada,2024-06-12 15:29:39,2024-06-12 07:54:04,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0103,USR6663ED4C,accesos_permisos; onedrive_sharepoint; hardware_pc,467,Solucionada,Media,Cerrada,2025-02-05 16:47:06,2025-02-05 09:30:09,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0104,USR9381C4EE,hardware_pc,163,Solucionada,Media,Cerrada,2025-01-09 11:03:34,2025-01-03 16:02:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0105,USRE54343A1,erp_corporativo; correo_outlook,253,Solucionada,Media,Cerrada,2025-01-01 21:32:38,2024-12-23 10:20:35,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0106,USR6663ED4C,hardware_pc,77,Cerrada fuera de plazo,Alta,Cerrada,2024-07-08 15:38:21,2024-07-08 07:55:02,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0107,USREF5050EB,instalacion_software,121,Solucionada,Baja,Cerrada,2025-02-07 12:11:19,2025-02-05 10:43:29,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0108,USR59D799B0,retiro; correo_outlook,223,Solucionada,Critica,Cerrada,2025-03-13 09:53:39,2025-03-11 22:09:22,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0109,USR6B98420F,software_analisis; hardware_pc; herramientas_generales,180,Solucionada,Baja,Cerrada,2024-12-24 16:35:46,2024-12-23 09:31:16,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0110,USRF1DFD803,accesos_permisos; correo_outlook; hardware_pc,361,Solucionada,Critica,Cerrada,2024-09-05 09:58:13,2024-09-03 16:17:33,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0111,USR71F8F07A,erp_corporativo,253,Solucionada,Media,Cerrada,2025-05-21 15:32:18,2025-05-21 08:50:07,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0112,USR84CDAE28,hardware_pc; perifericos,307,Solucionada,Media,Cerrada,2024-08-12 20:58:43,2024-08-01 15:14:53,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0113,USRCB488FDF,software_analisis,115,Solucionada,Baja,Cerrada,2025-02-12 11:42:16,2025-02-10 10:00:20,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0114,USRF3276A80,correo_outlook,81,Solucionada,Critica,Cerrada,2024-12-02 15:27:56,2024-12-02 09:08:35,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0115,USR1A071523,correo_outlook,64,Cerrada fuera de plazo,Critica,Cerrada,2024-12-17 14:17:30,2024-12-17 12:20:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0116,USR69E792EA,hardware_pc,129,Solucionada,Alta,Cerrada,2025-03-26 07:26:01,2025-03-21 15:52:12,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0117,USR51CD77F8,ingreso; accesos_permisos,203,Cerrada fuera de plazo,Media,Cerrada,2024-07-24 16:17:46,2024-07-24 09:17:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0118,USR46980826,hardware_pc,164,Solucionada,Media,Cerrada,2024-10-28 17:52:15,2024-10-08 10:27:16,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0119,USR8787D1A3,correo_outlook,755,Solucionada,Media,Cerrada,2024-08-07 23:12:39,2024-07-31 14:57:43,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0120,USRB159DA06,ingreso; vpn,150,Solucionada,Media,Cerrada,2024-10-30 17:12:40,2024-10-30 09:18:11,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0121,USR6B089894,accesos_permisos,188,Solucionada,Media,Cerrada,2024-06-03 05:18:44,2024-05-31 10:47:41,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0122,USRAD4A6C5C,correo_outlook,210,Solucionada,Media,Cerrada,2024-07-25 02:38:44,2024-06-24 13:38:21,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0123,USRD8E69BB9,acceso_remoto; accesos_permisos; erp_corporativo,366,Solucionada,Baja,Cerrada,2024-09-20 13:32:23,2024-09-19 16:03:14,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0124,USR8981CA99,erp_corporativo; instalacion_software,260,Solucionada,Baja,Cerrada,2024-12-12 13:06:24,2024-12-11 15:17:46,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0125,USR984E5090,mfa_authenticator; contrasena_desbloqueo,97,Vence Hoy,Media,Nueva,2025-05-23 16:12:36,2025-05-23 08:53:01,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0126,USR2D50EF37,paz_y_salvo; retiro; erp_corporativo,445,Cerrada fuera de plazo,Baja,Cerrada,2024-11-22 15:02:44,2024-11-21 15:28:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0127,USRCEFC8676,reportes_regulatorios; instalacion_software,159,Solucionada,Media,Cerrada,2024-10-24 09:08:15,2024-10-23 12:11:43,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0128,USR08CD4899,contrasena_desbloqueo; accesos_permisos; hardware_pc,144,Solucionada,Media,Cerrada,2024-12-19 15:47:25,2024-12-19 08:34:43,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0129,USR22D2001E,ingreso; vpn; red_wifi; accesos_permisos; erp_corporativo,278,Solucionada,Media,Cerrada,2025-02-04 13:04:40,2025-02-03 15:01:36,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0130,USR07E45599,instalacion_software,167,Solucionada,Baja,Cerrada,2024-06-03 08:55:10,2024-05-31 11:41:00,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0131,USRDAB37926,hardware_pc; perifericos,264,Solucionada,Media,Cerrada,2024-11-07 23:17:44,2024-10-10 16:50:39,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0132,USRFFDAAF93,correo_outlook; onedrive_sharepoint,99,Solucionada,Critica,Cerrada,2024-08-02 17:30:02,2024-08-02 11:55:36,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0133,USR6D4EB224,hardware_pc; prestamo_equipo,70,Solucionada,Media,Cerrada,2024-08-16 12:35:14,2024-08-14 10:32:15,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0134,USRDCCB6F43,reportes_regulatorios; instalacion_software,22,Solucionada,Media,Cerrada,2024-10-23 11:56:13,2024-10-22 15:06:55,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0135,USR726D2C95,reportes_regulatorios; hardware_pc; instalacion_software,167,Solucionada,Baja,Cerrada,2024-11-13 14:36:13,2024-11-12 17:23:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0136,USRDF826D73,backup; hardware_pc,315,Solucionada,Media,Cerrada,2024-08-13 04:54:52,2024-08-07 16:11:40,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0137,USREC03EFC6,contrasena_desbloqueo,156,Solucionada,Critica,Cerrada,2025-03-19 17:00:25,2025-03-19 15:06:53,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0138,USRC305ABA6,microsoft_365,162,Solucionada,Media,Cerrada,2025-04-28 13:52:16,2025-04-25 15:35:18,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0139,USREAAD80B3,red_wifi; acceso_remoto; accesos_permisos; erp_corporativo,304,Solucionada,Media,Cerrada,2024-07-31 12:39:00,2024-07-30 14:42:48,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0140,USR446C4B20,correo_outlook; instalacion_software,199,Cerrada fuera de plazo,Baja,Cerrada,2024-09-12 08:30:32,2024-09-11 10:59:11,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0141,USR22A00CE5,contrasena_desbloqueo; hardware_pc,234,Solucionada,Media,Cerrada,2024-06-07 10:11:36,2024-06-06 13:00:00,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0142,USRDF826D73,ingreso; accesos_permisos; correo_outlook; microsoft_365; licenciamiento,978,Solucionada,Media,Cerrada,2024-10-28 03:16:44,2024-10-21 12:21:30,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0143,USR71F8F07A,contrasena_desbloqueo,143,Solucionada,Media,Cerrada,2025-02-14 15:38:44,2025-02-14 08:32:35,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0144,USRB44F947C,contrasena_desbloqueo,97,Solucionada,Media,Cerrada,2024-11-25 07:06:03,2024-11-22 11:11:09,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0145,USR22D2001E,ingreso; vpn; contrasena_desbloqueo; accesos_permisos; erp_corporativo,354,Solucionada,Media,Cerrada,2024-12-03 16:51:20,2024-12-02 17:44:12,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0146,USR2CA7E11F,correo_outlook,333,Solucionada,Critica,Cerrada,2024-07-25 15:09:20,2024-07-25 09:33:20,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0147,USRC05CDD5F,contrasena_desbloqueo,112,Solucionada,Media,Cerrada,2025-02-25 15:26:57,2025-02-25 07:34:16,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0148,USR8A70DC27,accesos_permisos; software_analisis,249,Solucionada,Baja,Cerrada,2024-08-13 12:55:17,2024-08-12 12:54:21,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0149,USR22A00CE5,mfa_authenticator; accesos_permisos; instalacion_software,112,Solucionada,Alta,Cerrada,2024-08-14 09:37:01,2024-08-13 11:29:45,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0150,USR62257992,contrasena_desbloqueo,44,Solucionada,Media,Cerrada,2025-03-13 15:44:51,2025-03-13 07:56:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0151,USRE54343A1,contrasena_desbloqueo; accesos_permisos; hardware_pc,199,Solucionada,Media,Cerrada,2024-09-11 16:35:27,2024-09-11 09:17:51,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0152,USR2E0CB942,software_analisis; instalacion_software,27,Solucionada,Baja,Cerrada,2024-09-20 19:12:10,2024-09-18 10:18:06,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0153,USR98987765,paz_y_salvo; retiro; correo_outlook,298,Solucionada,Alta,Cerrada,2024-11-23 00:45:23,2024-11-15 15:08:13,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0154,USR5167C3AF,correo_outlook; microsoft_365; hardware_pc,272,Solucionada,Media,Cerrada,2024-07-17 09:42:29,2024-07-16 11:13:21,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0155,USRC05CDD5F,contrasena_desbloqueo; hardware_pc,302,Solucionada,Media,Cerrada,2024-12-17 17:26:43,2024-12-17 08:42:51,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0156,USR385DC8CE,mfa_authenticator; correo_outlook; hardware_pc; instalacion_software,343,Solucionada,Baja,Cerrada,2024-07-07 15:19:46,2024-06-24 08:46:52,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0157,USRDD3054AE,accesos_permisos; hardware_pc,256,Solucionada,Media,Cerrada,2024-09-18 16:35:08,2024-09-18 08:58:38,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0158,USR235E8E15,contrasena_desbloqueo; accesos_permisos,147,Solucionada,Media,Cerrada,2024-07-09 13:29:07,2024-07-08 16:31:37,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0159,USR102484A0,correo_outlook; hardware_pc,233,Solucionada,Media,Cerrada,2025-05-07 12:27:48,2025-05-06 15:47:36,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0160,USRAB5805EB,accesos_permisos,492,No Vencida,Media,Abierta,2025-05-22 17:31:30,2025-05-20 17:54:23,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0161,USREB09D3E5,hardware_pc; instalacion_software; herramientas_generales,861,Solucionada,Baja,Cerrada,2024-06-20 15:26:31,2024-06-19 12:45:11,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0162,USR76FE1527,paz_y_salvo; retiro; erp_corporativo; correo_outlook,328,Cerrada fuera de plazo,Alta,Cerrada,2024-11-19 21:07:24,2024-11-14 15:48:19,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0163,USR07E45599,microsoft_365,119,Solucionada,Media,Cerrada,2024-06-07 12:22:28,2024-06-06 15:08:42,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0164,USR98987765,paz_y_salvo; retiro; erp_corporativo; correo_outlook,310,Cerrada fuera de plazo,Alta,Cerrada,2024-11-12 11:00:44,2024-11-11 10:26:43,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0165,USR4905D3D2,contrasena_desbloqueo,133,Solucionada,Media,Cerrada,2025-05-09 09:20:25,2025-05-08 13:59:14,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0166,USRBC5DD6CA,contrasena_desbloqueo,140,Solucionada,Media,Cerrada,2025-03-13 16:14:53,2025-03-13 08:50:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0167,USRA65FF645,ingreso; acceso_remoto; contrasena_desbloqueo; accesos_permisos; hardware_pc,509,No Vencida,Media,Abierta,2025-05-22 16:25:47,2025-05-22 09:57:08,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0168,USRB9B7796B,reportes_regulatorios; instalacion_software,180,Solucionada,Media,Cerrada,2024-10-17 10:47:08,2024-10-16 13:39:44,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0169,USRE144DB75,software_analisis; correo_outlook; instalacion_software,76,Solucionada,Alta,Cerrada,2024-08-20 16:34:40,2024-08-20 08:52:15,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0170,USRE39DDDAC,software_analisis; microsoft_365; hardware_pc; instalacion_software,342,Cerrada fuera de plazo,Baja,Cerrada,2024-08-09 09:59:10,2024-08-08 14:57:31,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0171,USR56813D2F,correo_outlook; hardware_pc,328,Solucionada,Media,Cerrada,2024-12-13 12:55:35,2024-12-12 15:02:38,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0172,USR16B9C520,reportes_regulatorios; instalacion_software,548,Solucionada,Baja,Cerrada,2025-04-02 01:13:48,2025-03-27 11:23:15,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0173,USR59E8E67A,correo_outlook,881,Cerrada fuera de plazo,Critica,Cerrada,2024-09-11 14:13:48,2024-09-11 08:29:09,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0174,USR45B329B2,ingreso; vpn,167,Solucionada,Media,Cerrada,2024-09-26 11:09:12,2024-09-25 16:00:20,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0175,USRDF826D73,hardware_pc; seguridad_intune,268,Solucionada,Media,Cerrada,2025-02-28 15:58:37,2025-02-26 13:18:58,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0176,USR298E9FEC,instalacion_software,102,Solucionada,Baja,Cerrada,2025-02-13 15:53:19,2025-02-12 08:23:34,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0177,USR9B6F52B2,software_analisis; hardware_pc,190,Solucionada,Baja,Cerrada,2024-05-29 11:27:34,2024-05-28 13:52:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0178,USRB9B7796B,backup; accesos_permisos; reportes_regulatorios; correo_outlook; hardware_pc,496,Solucionada,Alta,Cerrada,2024-08-27 16:42:16,2024-08-22 10:49:43,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0179,USR8DBA0BB8,hardware_pc; perifericos,291,Solucionada,Alta,Cerrada,2024-08-14 09:10:44,2024-08-01 11:32:03,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0180,USR2E0CB942,software_analisis,54,Solucionada,Media,Cerrada,2025-05-09 17:38:44,2025-05-09 10:41:24,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0181,USR98987765,paz_y_salvo; retiro; correo_outlook,284,Cerrada fuera de plazo,Alta,Cerrada,2024-11-19 18:47:07,2024-11-15 08:18:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0182,USR4B95D0AC,reportes_regulatorios; instalacion_software,94,Solucionada,Baja,Cerrada,2024-12-12 16:26:38,2024-12-10 16:41:01,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0183,USRDF826D73,hardware_pc,670,Solucionada,Media,Cerrada,2024-10-28 19:29:39,2024-10-24 13:25:49,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0184,USR8787D1A3,hardware_pc,47,Solucionada,Alta,Cerrada,2024-09-03 07:51:12,2024-09-02 11:30:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0185,USRFC2D6CA0,contrasena_desbloqueo,113,Solucionada,Media,Cerrada,2025-02-25 15:26:24,2025-02-25 07:50:49,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0186,USR71F8F07A,erp_corporativo; instalacion_software,153,Solucionada,Baja,Cerrada,2024-12-16 16:36:34,2024-12-13 07:25:23,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0187,USR9381C4EE,correo_outlook; hardware_pc; impresora,308,Solucionada,Alta,Cerrada,2024-05-29 11:26:29,2024-05-28 14:48:11,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0188,USR28CBF60A,mfa_authenticator,149,Solucionada,Critica,Cerrada,2024-09-24 14:47:08,2024-09-24 08:58:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0189,USR38940012,accesos_permisos; correo_outlook,61,No Vencida,Media,Abierta,2025-05-23 08:24:15,2025-05-22 11:14:07,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0190,USRDF916E79,hardware_pc; instalacion_software; herramientas_generales,187,Solucionada,Media,Cerrada,2024-10-17 10:09:34,2024-10-16 07:43:25,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0191,USRB0B49624,software_analisis; correo_outlook; hardware_pc; licenciamiento,515,Solucionada,Media,Cerrada,2024-06-13 16:35:39,2024-06-13 08:39:12,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0192,USR68C2938E,red_wifi; mfa_authenticator; contrasena_desbloqueo; accesos_permisos; microsoft_365,607,Solucionada,Media,Cerrada,2025-05-15 15:36:24,2025-05-15 08:33:03,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0193,USREC03EFC6,mfa_authenticator; contrasena_desbloqueo,151,Solucionada,Critica,Cerrada,2025-03-19 16:53:00,2025-03-19 14:48:19,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0194,USR68C2938E,hardware_pc; perifericos,175,Solucionada,Alta,Cerrada,2024-08-13 18:03:37,2024-08-10 10:02:22,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0195,USR98987765,paz_y_salvo; retiro; correo_outlook,286,Cerrada fuera de plazo,Alta,Cerrada,2024-12-03 08:23:25,2024-11-29 07:49:41,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0196,USRC05CDD5F,erp_corporativo; instalacion_software,68,Solucionada,Baja,Cerrada,2024-09-18 08:40:05,2024-09-17 09:51:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0197,USREDF6B189,accesos_permisos; correo_outlook,414,Solucionada,Media,Cerrada,2025-04-30 07:39:57,2025-04-16 11:59:59,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0198,USR46B1D267,correo_outlook; hardware_pc; perifericos,98,Solucionada,Media,Cerrada,2024-06-28 19:51:02,2024-06-21 11:02:20,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0199,USR68C2938E,red_wifi; acceso_remoto; mfa_authenticator; contrasena_desbloqueo; accesos_permisos; microsoft_365,575,Solucionada,Media,Cerrada,2025-05-12 14:22:45,2025-05-06 18:09:48,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0200,USR0FCBD2B9,correo_outlook,360,Solucionada,Critica,Cerrada,2024-07-29 20:07:41,2024-07-25 15:01:37,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0201,USR5167C3AF,correo_outlook; hardware_pc,161,Solucionada,Alta,Cerrada,2024-12-06 23:25:28,2024-11-22 15:40:24,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0202,USRA84AB316,correo_outlook,106,Cerrada fuera de plazo,Critica,Cerrada,2024-12-24 11:40:41,2024-12-23 16:33:04,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0203,USR9B6F52B2,correo_outlook,364,Solucionada,Critica,Cerrada,2024-07-10 15:23:20,2024-07-10 09:12:46,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0204,USR6BD6CDB8,red_wifi; accesos_permisos; correo_outlook; hardware_pc; perifericos,706,Solucionada,Alta,Cerrada,2024-07-16 15:19:48,2024-07-16 08:20:23,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0205,USRB2922DCD,instalacion_software,55,Solucionada,Media,Cerrada,2025-03-19 13:49:13,2025-03-18 16:48:04,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0206,USRD5E517D4,hardware_pc; instalacion_software; licenciamiento,227,Solucionada,Baja,Cerrada,2024-08-22 11:37:22,2024-08-21 14:50:23,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0207,USRAD3C6FD5,microsoft_365,159,Solucionada,Baja,Cerrada,2024-06-07 14:38:21,2024-06-07 07:43:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0208,USRC0A1072F,accesos_permisos; correo_outlook,291,Solucionada,Media,Cerrada,2025-03-14 07:36:18,2025-03-12 14:23:19,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0209,USRF016A212,software_analisis; instalacion_software,33,Solucionada,Alta,Cerrada,2024-08-29 11:34:31,2024-08-28 15:43:13,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0210,USRF1DFD803,accesos_permisos; correo_outlook; hardware_pc; impresora,1395,Solucionada,Media,Cerrada,2025-05-30 21:43:56,2025-04-10 15:03:44,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0211,USRD5E517D4,accesos_permisos; correo_outlook; onedrive_sharepoint,516,Solucionada,Media,Cerrada,2024-08-12 06:42:36,2024-08-06 17:28:11,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0212,USR42493D24,contrasena_desbloqueo; accesos_permisos; hardware_pc,174,Solucionada,Critica,Cerrada,2025-03-17 11:54:10,2025-03-17 10:03:26,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0213,USR42493D24,hardware_pc; perifericos,63,Solucionada,Media,Cerrada,2025-04-24 02:23:44,2025-04-15 10:46:33,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0214,USR6E511155,correo_outlook,363,Solucionada,Alta,Cerrada,2024-08-02 17:13:38,2024-08-02 09:13:01,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0215,USR29BE125A,accesos_permisos,180,Solucionada,Media,Cerrada,2024-07-31 10:28:31,2024-07-30 14:33:20,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0216,USRE8EA863F,microsoft_365,10,Solucionada,Media,Cerrada,2024-08-02 11:46:51,2024-08-01 12:18:02,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0217,USR69E792EA,correo_outlook,196,Cerrada fuera de plazo,Media,Cerrada,2024-07-30 14:04:49,2024-07-29 21:18:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0218,USR2F28F152,contrasena_desbloqueo; accesos_permisos; herramientas_generales,110,Solucionada,Media,Cerrada,2025-04-07 10:16:53,2025-04-04 10:27:19,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0219,USRF1DFD803,accesos_permisos; correo_outlook; hardware_pc,179,Solucionada,Media,Cerrada,2025-05-08 16:20:36,2025-05-06 08:35:18,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0220,USRA3831C84,hardware_pc,456,Cerrada fuera de plazo,Media,Cerrada,2024-07-30 14:18:53,2024-07-29 15:50:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0221,USRA4ACCCEB,hardware_pc,10,Solucionada,Alta,Cerrada,2024-11-06 13:26:40,2024-10-21 08:37:06,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0222,USR06692223,vpn; acceso_remoto; accesos_permisos; erp_corporativo,148,Solucionada,Media,Cerrada,2025-04-22 16:40:59,2025-04-22 08:46:31,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0223,USR1A2E5273,acceso_remoto; correo_outlook; hardware_pc; instalacion_software,585,Solucionada,Baja,Cerrada,2024-10-22 15:31:55,2024-10-15 17:07:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0224,USRCEF00DA3,correo_outlook,272,Solucionada,Media,Cerrada,2024-09-18 08:53:18,2024-09-17 11:54:25,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0225,USRF31A69F3,software_analisis; licenciamiento,102,Solucionada,Media,Cerrada,2025-05-19 12:57:29,2025-05-16 11:46:00,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0226,USRC305ABA6,contrasena_desbloqueo,94,Solucionada,Critica,Cerrada,2024-08-21 14:54:20,2024-08-21 08:52:21,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0227,USR3C35D777,ingreso; reportes_regulatorios; instalacion_software,224,Cerrada fuera de plazo,Media,Cerrada,2024-12-12 13:11:37,2024-12-11 16:40:15,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0228,USR14710D23,microsoft_365; onedrive_sharepoint; hardware_pc,541,Cerrada fuera de plazo,Media,Cerrada,2025-05-05 06:44:11,2025-05-02 12:01:45,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0229,USR95AB8F84,perifericos; prestamo_equipo,40,Solucionada,Baja,Cerrada,2024-09-30 10:25:37,2024-09-27 08:32:37,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0230,USRCEFC8676,correo_outlook,120,Solucionada,Critica,Cerrada,2024-08-01 22:04:05,2024-08-01 15:49:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0231,USR6C653122,vpn; contrasena_desbloqueo; accesos_permisos; hardware_pc; instalacion_software,425,Solucionada,Media,Cerrada,2024-06-11 14:49:00,2024-06-11 07:17:31,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0232,USR8434B0D2,correo_outlook,139,Solucionada,Critica,Cerrada,2024-09-19 14:50:15,2024-09-19 08:48:55,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0233,USR07E45599,accesos_permisos; microsoft_365; instalacion_software,236,Solucionada,Media,Cerrada,2024-09-25 15:59:50,2024-09-24 17:26:21,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0234,USR617413E9,microsoft_365; onedrive_sharepoint,101,Solucionada,Media,Cerrada,2024-07-18 09:59:00,2024-07-17 12:26:14,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0235,USR8DBA0BB8,microsoft_365; hardware_pc,211,Solucionada,Critica,Cerrada,2024-10-02 21:35:16,2024-10-02 15:07:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0236,USR76FE1527,paz_y_salvo; retiro; correo_outlook,337,Cerrada fuera de plazo,Alta,Cerrada,2024-12-03 12:22:20,2024-11-29 13:01:51,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0237,USR68C2938E,vpn; red_wifi; erp_corporativo; hardware_pc,700,Solucionada,Alta,Cerrada,2025-03-26 16:51:36,2025-03-26 12:35:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0238,USR65705620,microsoft_365,258,Solucionada,Media,Cerrada,2025-03-10 05:35:42,2025-03-07 11:29:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0239,USR27FC9DAB,accesos_permisos,417,Solucionada,Media,Cerrada,2024-07-01 08:15:55,2024-06-28 11:43:23,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0240,USRF1DFD803,mfa_authenticator; hardware_pc; instalacion_software,173,Solucionada,Alta,Cerrada,2024-07-29 15:35:46,2024-07-29 08:15:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0241,USR59D799B0,software_analisis; instalacion_software,73,Solucionada,Alta,Cerrada,2024-06-10 12:28:13,2024-06-07 10:06:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0242,USR6BD6CDB8,hardware_pc; instalacion_software,195,Solucionada,Media,Cerrada,2025-04-17 15:42:06,2025-04-17 08:42:31,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0243,USR397F746E,ingreso; correo_outlook; hardware_pc,1013,Solucionada,Alta,Cerrada,2024-11-11 10:43:50,2024-11-06 10:34:14,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0244,USR9381C4EE,perifericos,242,Solucionada,Media,Cerrada,2024-10-15 09:37:01,2024-10-14 10:35:36,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0245,USRC83C388C,correo_outlook,35,Solucionada,Media,Cerrada,2024-09-06 09:22:49,2024-09-05 11:47:56,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0246,USR4CBF80E6,mfa_authenticator; accesos_permisos; microsoft_365; hardware_pc,186,Solucionada,Media,Cerrada,2025-05-08 16:13:14,2025-05-08 09:56:22,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0247,USRF1DFD803,instalacion_software; herramientas_generales,78,Solucionada,Media,Cerrada,2025-03-21 08:58:13,2025-03-20 12:21:48,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0248,USR397F746E,retiro; erp_corporativo; correo_outlook,233,Solucionada,Alta,Cerrada,2024-11-12 13:06:38,2024-11-11 16:34:41,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0249,USR29328610,instalacion_software; herramientas_generales,72,Solucionada,Media,Cerrada,2024-12-20 08:59:07,2024-12-19 11:16:15,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0250,USR5223A0C1,accesos_permisos; onedrive_sharepoint,491,Solucionada,Media,Cerrada,2025-02-12 10:03:30,2025-02-11 13:32:26,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0251,USRDF826D73,ingreso,161,Cerrada fuera de plazo,Baja,Cerrada,2024-12-27 14:01:07,2024-12-25 16:19:59,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0252,USRDF826D73,correo_outlook; hardware_pc; instalacion_software,784,Solucionada,Media,Cerrada,2024-08-06 17:35:16,2024-07-23 14:52:50,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0253,USR6B089894,instalacion_software,303,Solucionada,Media,Cerrada,2024-11-15 09:29:01,2024-11-14 13:54:14,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0254,USR056AC293,ingreso; vpn; red_wifi; contrasena_desbloqueo,213,Solucionada,Media,Cerrada,2024-07-08 16:33:17,2024-07-08 08:50:43,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0255,USRD9CE27E0,backup; contrasena_desbloqueo; onedrive_sharepoint,81,Solucionada,Alta,Cerrada,2024-12-25 10:42:29,2024-12-24 17:44:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0256,USREDF6B189,hardware_pc; instalacion_software; licenciamiento; herramientas_generales,308,Solucionada,Media,Cerrada,2025-04-04 16:08:24,2025-04-03 17:17:42,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0257,USRC5A6CAC9,software_analisis; correo_outlook; instalacion_software; licenciamiento,143,Cerrada fuera de plazo,Critica,Cerrada,2024-08-20 22:54:34,2024-08-20 17:05:22,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0258,USR75384C59,ingreso; vpn,94,Solucionada,Media,Cerrada,2024-08-07 16:57:16,2024-08-07 09:14:38,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0259,USR31381FF4,contrasena_desbloqueo,190,No Vencida,Media,Abierta,2025-05-23 16:36:19,2025-05-23 08:30:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0260,USR9CE5AA45,perifericos,98,Solucionada,Media,Cerrada,2024-07-23 11:50:21,2024-07-11 10:25:06,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0261,USR2E0CB942,software_analisis; onedrive_sharepoint,239,Solucionada,Media,Cerrada,2025-05-07 15:14:25,2025-05-06 19:28:43,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0262,USR4905D3D2,contrasena_desbloqueo,137,Solucionada,Media,Cerrada,2024-10-14 15:22:29,2024-10-14 08:24:12,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0263,USR908551CC,microsoft_365; onedrive_sharepoint,400,Solucionada,Media,Cerrada,2024-08-21 14:11:50,2024-08-20 21:51:20,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0264,USR3303E528,accesos_permisos; correo_outlook,263,Solucionada,Critica,Cerrada,2024-07-17 18:37:49,2024-07-17 12:50:59,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0265,USR36069AFE,vpn; contrasena_desbloqueo; hardware_pc,111,Solucionada,Media,Cerrada,2024-07-16 16:07:54,2024-07-16 09:07:22,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0266,USR4ADCA89D,correo_outlook,147,Solucionada,Critica,Cerrada,2024-07-31 08:45:36,2024-07-29 10:04:06,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0267,USR1FF453EC,perifericos; prestamo_equipo,76,Solucionada,Baja,Cerrada,2024-11-14 16:56:24,2024-11-13 11:17:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0268,USR45D07AF4,,182,Solucionada,Alta,Cerrada,2024-11-05 11:04:43,2024-11-04 14:55:56,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0269,USRC4E5F70B,reportes_regulatorios; instalacion_software,27,Solucionada,Media,Cerrada,2024-11-22 16:06:02,2024-11-22 08:49:13,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0270,USRF7A888E6,correo_outlook,256,Solucionada,Critica,Cerrada,2024-06-07 16:24:02,2024-06-07 10:04:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0271,USR6BCD10DE,microsoft_365; hardware_pc,232,Solucionada,Media,Cerrada,2025-04-17 16:40:00,2025-04-17 08:51:42,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0272,USRF8CAAA28,software_analisis,108,Solucionada,Baja,Cerrada,2025-01-01 09:28:30,2024-12-31 11:08:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0273,USRF14AEB04,vpn,117,Solucionada,Media,Cerrada,2024-05-31 12:31:25,2024-05-30 16:01:22,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0274,USR52F53F6E,licenciamiento,90,Solucionada,Media,Cerrada,2024-12-23 15:29:43,2024-12-10 12:22:31,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0275,USRD8E69BB9,vpn; accesos_permisos,412,Solucionada,Media,Cerrada,2024-06-28 16:20:13,2024-06-28 08:34:49,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0276,USRB928FBDE,hardware_pc,148,Solucionada,Media,Cerrada,2024-06-17 15:57:05,2024-06-17 08:54:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0277,USREAAD80B3,accesos_permisos; erp_corporativo,452,Solucionada,Baja,Cerrada,2025-03-11 12:37:55,2025-03-07 14:28:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0278,USR14DA1E53,software_analisis,69,Solucionada,Alta,Cerrada,2024-08-19 11:29:12,2024-08-17 07:52:46,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0279,USRDF826D73,correo_outlook; herramientas_generales,338,Solucionada,Media,Cerrada,2025-05-06 19:30:59,2025-04-28 09:15:10,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0280,USR76FE1527,ingreso; erp_corporativo; correo_outlook; hardware_pc,450,Cerrada fuera de plazo,Alta,Cerrada,2024-12-03 08:22:29,2024-11-22 18:33:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0281,USR1EEB0967,acceso_remoto; correo_outlook; instalacion_software,191,Solucionada,Media,Cerrada,2025-05-06 15:34:18,2025-05-06 08:28:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0282,USR734E47EE,hardware_pc,309,Solucionada,Media,Cerrada,2024-12-16 17:58:50,2024-12-10 08:21:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0283,USR908551CC,software_analisis; correo_outlook; licenciamiento,115,Solucionada,Alta,Cerrada,2024-08-22 16:30:33,2024-08-21 16:25:03,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0284,USR69E792EA,backup; hardware_pc,330,Cerrada fuera de plazo,Alta,Cerrada,2024-12-16 09:30:00,2024-12-13 20:18:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0285,USRBF5B1348,perifericos,55,Solucionada,Media,Cerrada,2024-11-29 11:32:51,2024-11-28 15:01:04,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0286,USR5874E365,contrasena_desbloqueo; correo_outlook,110,Solucionada,Critica,Cerrada,2025-03-12 13:08:30,2025-03-12 11:14:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0287,USR2F28F152,accesos_permisos,153,Solucionada,Media,Cerrada,2025-04-15 17:35:59,2025-04-15 10:10:54,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0288,USRE065CE7C,hardware_pc; instalacion_software; herramientas_generales,590,Solucionada,Media,Cerrada,2025-04-25 08:57:59,2025-04-24 10:40:22,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0289,USRE1DA2B6D,accesos_permisos; correo_outlook; onedrive_sharepoint,581,Solucionada,Media,Cerrada,2024-08-01 19:26:29,2024-07-29 09:35:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0290,USRA00338C8,correo_outlook,116,Solucionada,Media,Cerrada,2024-07-16 19:53:00,2024-07-13 09:43:16,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0291,USR753F03BF,accesos_permisos; software_analisis,19,Solucionada,Media,Cerrada,2025-04-23 12:27:52,2025-04-22 15:45:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0292,USRA4ACCCEB,software_analisis; hardware_pc,141,Solucionada,Baja,Cerrada,2024-05-28 08:17:47,2024-05-27 10:21:18,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0293,USRAD3C6FD5,software_analisis,124,Solucionada,Critica,Cerrada,2024-11-05 20:08:07,2024-11-04 08:39:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0294,USR1A071523,correo_outlook; licenciamiento,127,Solucionada,Baja,Cerrada,2025-03-19 18:08:05,2025-03-17 11:20:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0295,USR65705620,acceso_remoto; instalacion_software,486,Solucionada,Media,Cerrada,2025-01-09 14:18:52,2025-01-08 16:22:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0296,USR967334BE,impresora; herramientas_generales,306,Solucionada,Alta,Cerrada,2024-06-21 16:18:44,2024-06-21 09:17:45,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0297,USR1B50233C,vpn,45,Solucionada,Media,Cerrada,2024-08-06 13:34:17,2024-08-05 16:03:34,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0298,USR03CB39D9,vpn; red_wifi,133,Solucionada,Media,Cerrada,2024-08-01 08:52:47,2024-07-31 10:01:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0299,USR14DA1E53,software_analisis; correo_outlook,175,Cerrada fuera de plazo,Alta,Cerrada,2024-08-16 15:29:27,2024-08-15 17:17:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0300,USRD5E517D4,instalacion_software; herramientas_generales,128,Solucionada,Media,Cerrada,2025-04-15 16:32:02,2025-04-15 09:25:02,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0301,USR131A9B7A,reportes_regulatorios; instalacion_software,23,Solucionada,Media,Cerrada,2024-10-30 16:32:56,2024-10-30 08:37:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0302,USREF5050EB,accesos_permisos; correo_outlook,437,Cerrada fuera de plazo,Media,Cerrada,2025-01-03 08:35:13,2025-01-02 09:24:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0303,USR3C88CE2D,ingreso; accesos_permisos,395,Solucionada,Media,Cerrada,2024-08-22 07:57:14,2024-08-21 11:16:35,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0304,USR008F82AC,hardware_pc,226,Solucionada,Baja,Cerrada,2024-08-22 12:38:57,2024-08-19 09:10:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0305,USRC0164963,vpn; red_wifi,142,Solucionada,Media,Cerrada,2024-06-11 16:35:25,2024-06-11 08:23:39,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0306,USRD5A06473,onedrive_sharepoint,298,Solucionada,Media,Cerrada,2024-08-20 14:34:57,2024-08-19 08:14:41,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0307,USRCE5DE37D,software_analisis,99,Solucionada,Baja,Cerrada,2024-08-13 08:52:38,2024-08-12 10:48:29,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0308,USR31381FF4,reportes_regulatorios; instalacion_software,104,Solucionada,Media,Cerrada,2024-09-17 09:54:55,2024-09-16 11:46:53,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0309,USR9ACE2FC1,reportes_regulatorios; instalacion_software,84,Solucionada,Baja,Cerrada,2024-10-01 16:20:32,2024-09-30 15:22:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0310,USR93C4FAB5,perifericos,165,Solucionada,Media,Cerrada,2024-11-13 17:19:58,2024-11-08 14:28:42,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0311,USR1A071523,correo_outlook,152,Solucionada,Planeacion,Cerrada,2024-12-12 08:39:02,2024-12-05 12:11:10,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0312,USR2E0CB942,instalacion_software,291,Solucionada,Media,Cerrada,2024-09-11 10:12:25,2024-09-10 12:30:11,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0313,USR49CB9EB9,hardware_pc,174,Solucionada,Critica,Cerrada,2024-09-16 06:27:47,2024-09-13 14:30:49,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0314,USR1D8074B0,software_analisis; correo_outlook; hardware_pc; instalacion_software,1222,Solucionada,Alta,Cerrada,2024-05-28 15:17:20,2024-05-27 17:48:34,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0315,USRCAB34860,mfa_authenticator; contrasena_desbloqueo,135,Solucionada,Alta,Cerrada,2024-05-29 10:15:53,2024-05-28 11:11:37,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0316,USR89E2276D,reportes_regulatorios; instalacion_software,99,Solucionada,Media,Cerrada,2024-11-25 08:30:12,2024-11-22 11:35:25,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0317,USR328196A5,ingreso; mfa_authenticator; hardware_pc; instalacion_software,271,Solucionada,Alta,Cerrada,2024-10-01 09:43:21,2024-09-30 10:38:04,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0318,USR0C73A3A3,hardware_pc,164,Solucionada,Baja,Cerrada,2024-05-29 10:03:23,2024-05-28 14:10:23,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0319,USRBFA94AFA,acceso_remoto; contrasena_desbloqueo; accesos_permisos; erp_corporativo,305,Solucionada,Baja,Cerrada,2025-03-18 16:28:46,2025-03-17 17:12:43,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0320,USR0FCAF2C9,erp_corporativo; instalacion_software,86,Cerrada fuera de plazo,Baja,Cerrada,2024-08-29 09:27:05,2024-08-28 14:21:39,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0321,USRF3276A80,accesos_permisos; correo_outlook,149,Solucionada,Alta,Cerrada,2025-03-05 09:00:21,2025-03-04 16:32:06,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0322,USRA65FF645,ingreso; accesos_permisos; erp_corporativo; correo_outlook,590,Solucionada,Alta,Cerrada,2024-07-02 15:34:16,2024-07-01 18:38:07,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0323,USR8817D5CD,vpn; contrasena_desbloqueo; accesos_permisos,263,Solucionada,Media,Cerrada,2024-05-28 11:49:29,2024-05-27 12:27:11,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0324,USRFED3AAAA,erp_corporativo,98,Solucionada,Media,Cerrada,2024-07-12 11:28:18,2024-07-11 13:11:53,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0325,USR908551CC,correo_outlook; licenciamiento,210,Solucionada,Baja,Cerrada,2024-09-23 04:54:59,2024-09-17 08:37:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0326,USR1A2E5273,correo_outlook,404,Solucionada,Critica,Cerrada,2025-02-03 17:20:52,2025-02-03 15:07:49,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0327,USRF14AEB04,vpn; hardware_pc; instalacion_software,127,Solucionada,Media,Cerrada,2025-03-27 08:36:37,2025-03-26 11:17:45,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0328,USR2F28F152,red_wifi; hardware_pc,183,Solucionada,Media,Cerrada,2024-09-11 14:46:01,2024-09-10 16:16:46,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0329,USRFC2D6CA0,reportes_regulatorios; instalacion_software,144,Solucionada,Baja,Cerrada,2024-05-27 14:41:00,2024-05-24 11:40:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0330,USR7733755D,vpn; correo_outlook,450,Solucionada,Media,Cerrada,2025-01-08 13:43:53,2024-12-30 17:14:59,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0331,USR2AE325A9,hardware_pc,71,Solucionada,Baja,Cerrada,2025-03-14 15:07:03,2025-03-13 15:11:35,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0332,USRC0A1072F,hardware_pc,306,Solucionada,Media,Cerrada,2025-03-31 06:03:22,2025-03-20 13:08:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0333,USR6663ED4C,perifericos,10,Solucionada,Baja,Cerrada,2024-07-24 18:45:42,2024-07-23 10:35:02,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0334,USR13EDE783,reportes_regulatorios; instalacion_software,131,Solucionada,Media,Cerrada,2024-12-06 11:02:23,2024-12-05 11:12:33,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0335,USRBD08F4F8,acceso_remoto; accesos_permisos; hardware_pc; instalacion_software,158,Solucionada,Baja,Cerrada,2025-03-28 16:14:19,2025-03-27 09:45:42,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0336,USR995D5FD2,vpn; erp_corporativo,477,Cerrada fuera de plazo,Media,Cerrada,2025-04-21 16:08:45,2025-04-21 08:56:41,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0337,USR03CB39D9,reportes_regulatorios; instalacion_software,113,Solucionada,Media,Cerrada,2024-12-20 15:38:06,2024-12-19 16:55:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0338,USR2CA7E11F,instalacion_software,133,Solucionada,Baja,Cerrada,2024-06-13 08:45:12,2024-06-12 10:53:31,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0339,USR0050A440,acceso_remoto; accesos_permisos; instalacion_software,302,Cerrada fuera de plazo,Baja,Cerrada,2024-09-02 05:32:27,2024-08-28 10:46:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0340,USRBD08F4F8,software_analisis; instalacion_software,160,Solucionada,Media,Cerrada,2025-05-12 16:10:08,2025-05-12 09:54:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0341,USR0130B0CA,reportes_regulatorios; hardware_pc; instalacion_software,487,Cerrada fuera de plazo,Media,Cerrada,2024-12-19 09:31:54,2024-12-18 11:45:18,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0342,USRDC6737E5,vpn; red_wifi; accesos_permisos; hardware_pc,278,Solucionada,Media,Cerrada,2024-07-08 07:13:38,2024-07-05 12:09:22,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0343,USRED53AB0F,microsoft_365; hardware_pc,310,Vence Hoy,Media,Abierta,2025-05-23 20:10:36,2025-05-21 10:54:20,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0344,USR95AB8F84,perifericos; prestamo_equipo,49,Solucionada,Baja,Cerrada,2024-09-23 19:02:32,2024-09-16 17:50:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0345,USR40AB469A,ingreso; hardware_pc,191,Solucionada,Media,Cerrada,2025-03-14 09:39:23,2025-03-13 12:37:24,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0346,USR907E9210,software_analisis,14,Cerrada fuera de plazo,Baja,Cerrada,2024-06-19 17:08:32,2024-06-19 09:19:44,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0347,USRD2F38FF9,mfa_authenticator; contrasena_desbloqueo; correo_outlook,286,Solucionada,Critica,Cerrada,2024-08-01 15:48:26,2024-08-01 09:39:00,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0348,USR45B329B2,perifericos; prestamo_equipo,114,Solucionada,Baja,Cerrada,2024-08-15 17:19:50,2024-08-14 08:12:43,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0349,USR21B5659C,mfa_authenticator; contrasena_desbloqueo; accesos_permisos,104,Solucionada,Alta,Cerrada,2024-07-19 12:28:11,2024-07-18 14:46:34,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0350,USRF32A3F69,hardware_pc; instalacion_software; seguridad_intune,585,Solucionada,Media,Cerrada,2025-04-11 18:37:46,2025-03-24 11:36:11,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0351,USR9CE5AA45,hardware_pc,52,Solucionada,Alta,Cerrada,2024-06-18 01:33:03,2024-06-12 10:11:13,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0352,USRC50BD6D9,software_analisis; instalacion_software,121,Solucionada,Alta,Cerrada,2024-08-28 18:56:47,2024-08-26 10:27:01,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0353,USR56813D2F,vpn; accesos_permisos,249,Solucionada,Media,Cerrada,2024-07-30 00:32:29,2024-07-25 15:39:04,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0354,USR8566EEF1,correo_outlook,171,Solucionada,Media,Cerrada,2025-01-02 12:04:30,2025-01-01 08:40:29,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0355,USRA84AB316,acceso_remoto; erp_corporativo; correo_outlook; hardware_pc; perifericos,368,No Vencida,Media,Abierta,2025-05-22 14:29:44,2025-05-22 08:08:56,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0356,USR9BEE4BD4,instalacion_software,56,Solucionada,Baja,Cerrada,2025-03-20 06:54:18,2025-03-18 14:54:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0357,USR056AC293,accesos_permisos; correo_outlook; microsoft_365; instalacion_software,394,Solucionada,Critica,Cerrada,2024-08-16 15:23:35,2024-08-16 08:58:48,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0358,USRDF826D73,correo_outlook; instalacion_software; herramientas_generales,129,Solucionada,Baja,Cerrada,2025-03-10 12:18:25,2025-03-07 09:08:03,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0359,USR0A7204A5,onedrive_sharepoint,242,Solucionada,Media,Cerrada,2024-07-24 21:43:39,2024-07-16 15:02:20,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0360,USRF1DFD803,hardware_pc,100,Solucionada,Alta,Cerrada,2024-08-08 13:30:50,2024-08-05 16:09:05,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0361,USRFFDAAF93,accesos_permisos; onedrive_sharepoint,172,Solucionada,Media,Cerrada,2024-11-28 11:05:52,2024-11-27 14:12:56,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0362,USR984E5090,accesos_permisos; software_analisis; microsoft_365; onedrive_sharepoint,716,Solucionada,Media,Cerrada,2024-10-23 15:37:20,2024-10-22 11:39:29,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0363,USREB6C3BC5,ingreso; correo_outlook; microsoft_365,188,Solucionada,Critica,Cerrada,2024-10-01 15:28:13,2024-09-30 08:56:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0364,USR2E0CB942,software_analisis,54,Solucionada,Baja,Cerrada,2024-10-24 16:49:16,2024-10-23 10:23:18,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0365,USRD7BA54A1,software_analisis; instalacion_software,88,Solucionada,Alta,Cerrada,2024-09-06 10:17:53,2024-09-02 11:07:19,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0366,USRE22B42BF,software_analisis; correo_outlook; hardware_pc; instalacion_software,325,Solucionada,Alta,Cerrada,2024-09-16 16:21:12,2024-09-12 16:06:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0367,USR59D799B0,correo_outlook; herramientas_generales,294,Solucionada,Baja,Cerrada,2025-03-26 15:20:24,2025-03-25 15:32:24,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0368,USRCB488FDF,software_analisis; microsoft_365; instalacion_software; licenciamiento,292,Solucionada,Media,Cerrada,2025-04-10 13:14:44,2025-04-09 16:26:01,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0369,USRA9483903,instalacion_software,62,Solucionada,Media,Cerrada,2024-10-10 15:28:01,2024-10-09 18:00:55,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0370,USR581FA800,onedrive_sharepoint,157,Solucionada,Media,Cerrada,2025-04-17 16:53:24,2025-04-17 09:58:39,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0371,USR52F53F6E,licenciamiento,115,Cerrada fuera de plazo,Baja,Cerrada,2024-08-15 08:46:29,2024-08-14 11:53:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0372,USRF090B74B,accesos_permisos; onedrive_sharepoint,308,Solucionada,Media,Cerrada,2024-07-08 11:56:30,2024-07-05 11:25:06,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0373,USREC84AA14,prestamo_equipo,134,Solucionada,Baja,Cerrada,2024-12-25 18:08:13,2024-12-23 09:20:59,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0374,USR2CA7E11F,correo_outlook,93,Solucionada,Media,Cerrada,2024-06-12 08:33:02,2024-06-11 10:22:14,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0375,USR1D8074B0,hardware_pc,79,Solucionada,Critica,Cerrada,2024-10-09 17:13:27,2024-10-09 10:46:31,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0376,USR235E8E15,mfa_authenticator,162,Solucionada,Alta,Cerrada,2024-05-31 10:07:31,2024-05-30 10:30:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0377,USR52DD18E2,hardware_pc,323,Solucionada,Media,Cerrada,2024-08-05 20:28:56,2024-07-26 10:27:18,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0378,USR204E5A36,hardware_pc; instalacion_software; herramientas_generales,141,Solucionada,Baja,Cerrada,2025-03-28 07:25:31,2025-03-26 14:27:24,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0379,USRBB927120,reportes_regulatorios,99,Solucionada,Media,Cerrada,2024-12-24 13:09:04,2024-12-23 15:17:24,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0380,USRCBFA1561,hardware_pc,66,Solucionada,Critica,Cerrada,2024-09-10 15:17:35,2024-09-10 08:58:46,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0381,USRC83C388C,accesos_permisos; correo_outlook,128,Cerrada fuera de plazo,Critica,Cerrada,2024-08-23 22:55:40,2024-08-23 16:30:25,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0382,USRF14AEB04,perifericos; prestamo_equipo,90,Solucionada,Baja,Cerrada,2024-12-19 10:45:03,2024-12-17 07:49:00,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0383,USR8F413D08,software_analisis,270,Cerrada fuera de plazo,Alta,Cerrada,2024-07-29 16:13:55,2024-07-29 09:04:44,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0384,USR76FE1527,paz_y_salvo; retiro; correo_outlook,321,Solucionada,Alta,Cerrada,2024-11-12 07:57:08,2024-11-11 09:36:59,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0385,USR29F8EE34,onedrive_sharepoint,67,Solucionada,Media,Cerrada,2025-04-09 09:26:57,2025-04-08 13:10:07,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0386,USR6BD6CDB8,correo_outlook,52,Solucionada,Critica,Cerrada,2025-02-10 10:46:06,2025-02-10 08:45:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0387,USR0130B0CA,accesos_permisos; correo_outlook; microsoft_365; onedrive_sharepoint; hardware_pc; perifericos; instalacion_software,509,Solucionada,Alta,Cerrada,2025-02-05 06:21:26,2025-02-04 14:08:41,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0388,USRD35CBD29,software_analisis; hardware_pc,123,Solucionada,Baja,Cerrada,2024-10-15 17:10:40,2024-10-15 09:58:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0389,USR0C73A3A3,mfa_authenticator; contrasena_desbloqueo,25,Solucionada,Alta,Cerrada,2024-10-01 08:25:11,2024-09-30 11:14:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0390,USR49CB9EB9,correo_outlook,313,Solucionada,Baja,Cerrada,2025-03-17 01:45:57,2025-03-13 11:49:54,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0391,USR617ACADD,erp_corporativo; correo_outlook,206,Solucionada,Critica,Cerrada,2024-06-14 16:21:05,2024-06-14 10:28:04,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0392,USR4905D3D2,hardware_pc; perifericos,59,Solucionada,Media,Cerrada,2024-10-22 10:29:47,2024-10-21 14:10:51,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0393,USR3100F667,accesos_permisos; onedrive_sharepoint,109,Cerrada fuera de plazo,Media,Cerrada,2024-10-18 12:05:30,2024-10-17 14:59:35,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0394,USRDAB37926,correo_outlook; hardware_pc; instalacion_software,376,Solucionada,Baja,Cerrada,2024-08-14 11:24:27,2024-08-13 14:51:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0395,USR908551CC,correo_outlook; hardware_pc; perifericos,868,Solucionada,Alta,Cerrada,2024-05-24 11:01:07,2024-05-23 11:22:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0396,USR07E45599,ingreso; vpn; contrasena_desbloqueo; hardware_pc,184,Solucionada,Media,Cerrada,2024-07-08 16:47:18,2024-07-08 09:43:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0397,USR07EEE02E,mfa_authenticator,130,Solucionada,Alta,Cerrada,2025-03-03 14:03:54,2025-03-03 08:47:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0398,USR688C913D,vpn,216,Solucionada,Media,Cerrada,2024-05-28 16:40:15,2024-05-28 09:24:03,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0399,USRB82E39AA,mfa_authenticator; accesos_permisos,232,Solucionada,Baja,Cerrada,2024-08-06 04:35:36,2024-07-31 17:31:10,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0400,USR30CC7590,contrasena_desbloqueo,166,Solucionada,Critica,Cerrada,2025-03-19 16:08:29,2025-03-19 14:13:09,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0401,USRC0A1072F,ingreso; microsoft_365,192,Solucionada,Media,Cerrada,2025-03-12 16:11:17,2025-03-12 09:48:01,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0402,USR14D85C2C,hardware_pc,62,Solucionada,Alta,Cerrada,2024-10-11 16:45:22,2024-10-11 09:34:46,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0403,USR646EAB83,onedrive_sharepoint,38,Solucionada,Media,Cerrada,2025-05-05 07:29:02,2025-05-02 14:38:12,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0404,USR59D799B0,ingreso; accesos_permisos; software_analisis; correo_outlook; instalacion_software,527,Solucionada,Baja,Cerrada,2024-08-13 16:59:11,2024-08-10 08:49:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0405,USRC4E5F70B,reportes_regulatorios; instalacion_software,172,Solucionada,Media,Cerrada,2025-03-13 09:30:18,2025-03-12 12:20:08,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0406,USRDF826D73,hardware_pc,113,Solucionada,Media,Cerrada,2025-05-07 09:55:33,2025-05-06 12:20:50,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0407,USRD5E517D4,onedrive_sharepoint,98,Solucionada,Media,Cerrada,2024-09-21 09:38:41,2024-08-29 07:39:41,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0408,USR46B1D267,hardware_pc; herramientas_generales,178,Solucionada,Baja,Cerrada,2025-03-13 13:06:46,2025-03-12 14:41:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0409,USRE065CE7C,acceso_remoto; accesos_permisos; software_analisis; instalacion_software,351,Solucionada,Media,Cerrada,2025-04-18 18:24:03,2025-04-16 07:43:09,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0410,USR22D2001E,ingreso; vpn; red_wifi; accesos_permisos; erp_corporativo,426,Solucionada,Media,Cerrada,2024-10-02 16:48:39,2024-10-02 09:13:03,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0411,USRC305ABA6,software_analisis; instalacion_software; licenciamiento,109,Solucionada,Alta,Cerrada,2024-08-28 08:00:47,2024-08-27 11:33:33,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0412,USRE67BABBF,correo_outlook,147,Cerrada fuera de plazo,Media,Cerrada,2024-06-12 10:56:52,2024-06-11 11:41:24,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0413,USR581FA800,reportes_regulatorios; instalacion_software,99,Solucionada,Media,Cerrada,2024-07-11 11:25:05,2024-07-10 13:06:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0414,USR25C26ED9,acceso_remoto; accesos_permisos,143,Solucionada,Media,Cerrada,2024-09-13 13:15:51,2024-09-12 15:19:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0415,USRDDFB0752,accesos_permisos; hardware_pc,274,Cerrada fuera de plazo,Baja,Cerrada,2024-09-19 16:15:38,2024-09-19 09:08:48,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0416,USRF31A69F3,software_analisis; licenciamiento,126,Solucionada,Media,Cerrada,2025-05-19 05:00:25,2025-05-16 11:18:19,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0417,USR908551CC,retiro; software_analisis; instalacion_software; licenciamiento,208,Solucionada,Alta,Cerrada,2024-08-13 18:40:07,2024-08-07 15:45:29,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0418,USR676DF7E0,microsoft_365; hardware_pc,155,Solucionada,Alta,Cerrada,2024-08-12 07:47:29,2024-08-07 09:03:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0419,USR45B329B2,contrasena_desbloqueo; accesos_permisos; correo_outlook,173,Solucionada,Media,Cerrada,2024-07-09 11:33:12,2024-07-08 13:33:11,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0420,USR056AC293,ingreso; vpn; instalacion_software,156,Solucionada,Media,Cerrada,2024-11-05 17:55:20,2024-11-05 08:01:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0421,USRA88FD512,correo_outlook; microsoft_365,271,Solucionada,Critica,Cerrada,2024-07-22 01:21:42,2024-07-12 15:31:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0422,USR2D50EF37,paz_y_salvo; retiro; erp_corporativo,507,Cerrada fuera de plazo,Alta,Cerrada,2024-11-25 16:44:26,2024-11-22 12:28:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0423,USR1BF28929,perifericos,116,Solucionada,Baja,Cerrada,2024-10-11 10:28:38,2024-10-10 09:20:34,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0424,USRB9B7796B,erp_corporativo; instalacion_software,118,Solucionada,Baja,Cerrada,2024-09-20 16:52:52,2024-09-19 19:47:38,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0425,USR908551CC,software_analisis; licenciamiento,227,Solucionada,Alta,Cerrada,2024-07-02 17:49:59,2024-06-25 15:02:19,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0426,USR1B50233C,hardware_pc,30,Solucionada,Media,Cerrada,2024-10-10 14:31:23,2024-10-07 14:53:42,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0427,USR2F28F152,perifericos,72,Solucionada,Baja,Cerrada,2024-07-25 09:12:03,2024-07-24 11:57:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0428,USR807A833F,hardware_pc,575,Solucionada,Alta,Cerrada,2024-11-05 17:13:48,2024-10-28 10:43:43,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0429,USR2F28F152,hardware_pc; instalacion_software,87,Solucionada,Media,Cerrada,2024-10-11 10:40:52,2024-10-10 13:00:06,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0430,USR5FEB6FD7,contrasena_desbloqueo; accesos_permisos; reportes_regulatorios; instalacion_software; herramientas_generales,521,Solucionada,Baja,Cerrada,2025-03-10 18:24:01,2025-03-07 10:13:10,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0431,USR008F82AC,correo_outlook,539,Solucionada,Media,Cerrada,2025-04-14 13:26:14,2025-04-11 10:49:42,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0432,USR68C2938E,vpn; accesos_permisos,269,Solucionada,Media,Cerrada,2024-12-02 15:54:24,2024-12-02 08:38:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0433,USR2E0CB942,hardware_pc; perifericos,158,Solucionada,Alta,Cerrada,2024-08-13 14:56:24,2024-08-06 10:26:18,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0434,USR2BE6F638,reportes_regulatorios; instalacion_software,32,Solucionada,Media,Cerrada,2024-11-18 13:03:39,2024-11-15 10:47:48,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0435,USR3A0723AC,contrasena_desbloqueo,125,Solucionada,Media,Cerrada,2024-08-26 15:00:50,2024-08-26 07:49:01,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0436,USRFED3AAAA,vpn; erp_corporativo,86,Solucionada,Media,Cerrada,2024-12-24 16:56:43,2024-12-23 09:16:02,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0437,USRF3276A80,contrasena_desbloqueo; erp_corporativo; correo_outlook,169,Solucionada,Media,Cerrada,2024-10-02 11:25:56,2024-10-01 12:05:13,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0438,USRF14AEB04,instalacion_software,67,Solucionada,Baja,Cerrada,2024-08-29 08:19:38,2024-08-28 09:52:22,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0439,USRA2C4FD7E,contrasena_desbloqueo; accesos_permisos; instalacion_software,176,Solucionada,Media,Cerrada,2024-11-11 05:28:34,2024-11-08 11:47:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0440,USR0B78A90D,contrasena_desbloqueo,154,Solucionada,Media,Cerrada,2025-03-26 11:39:39,2025-03-25 14:40:18,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0441,USR3F3AA77A,hardware_pc; prestamo_equipo,158,Solucionada,Media,Cerrada,2024-08-19 03:57:00,2024-08-16 11:05:44,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0442,USRAF08EF93,software_analisis; correo_outlook; microsoft_365,390,Solucionada,Media,Cerrada,2025-03-12 17:08:22,2025-03-12 09:55:00,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0443,USR85DFFE97,mfa_authenticator,68,Solucionada,Alta,Cerrada,2025-03-25 17:09:06,2025-03-25 11:19:31,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0444,USR4E9A9DD9,vpn; red_wifi,234,Solucionada,Media,Cerrada,2024-06-07 17:36:06,2024-06-07 09:51:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0445,USRC83C388C,,51,Solucionada,Critica,Cerrada,2024-09-27 14:59:33,2024-09-27 09:15:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0446,USR3A0723AC,microsoft_365; hardware_pc; perifericos,256,Solucionada,Media,Cerrada,2025-04-07 12:43:38,2025-04-04 14:08:25,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0447,USR16B9C520,erp_corporativo; instalacion_software,139,Cerrada fuera de plazo,Baja,Cerrada,2024-11-11 11:37:17,2024-11-08 12:48:39,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0448,USR38940012,correo_outlook,109,Cerrada fuera de plazo,Critica,Cerrada,2024-07-30 15:31:56,2024-07-30 09:14:08,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0449,USRE28778AB,vpn,77,Solucionada,Media,Cerrada,2024-12-17 16:34:00,2024-12-17 08:52:00,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0450,USRD35CBD29,accesos_permisos; correo_outlook,125,Solucionada,Critica,Cerrada,2024-08-01 15:41:11,2024-08-01 09:22:26,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0451,USR397F746E,mfa_authenticator; hardware_pc; instalacion_software,46,Solucionada,Alta,Cerrada,2024-12-18 03:32:38,2024-12-04 15:52:59,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0452,USR223C5493,reportes_regulatorios; instalacion_software,39,Solucionada,Media,Cerrada,2024-10-07 16:21:13,2024-10-07 09:21:21,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0453,USR1D8074B0,retiro; software_analisis; hardware_pc; licenciamiento,742,Solucionada,Media,Cerrada,2025-04-03 16:29:39,2025-04-03 09:02:23,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0454,USR14DA1E53,software_analisis; correo_outlook; onedrive_sharepoint,1131,Solucionada,Alta,Cerrada,2024-08-22 12:42:12,2024-08-19 21:46:26,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0455,USRA9483903,correo_outlook; hardware_pc,55,Solucionada,Alta,Cerrada,2024-07-16 10:22:21,2024-06-12 14:51:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0456,USR21B0C9E9,ingreso; acceso_remoto; contrasena_desbloqueo; accesos_permisos; erp_corporativo,345,Solucionada,Media,Cerrada,2025-05-14 14:55:18,2025-05-12 09:22:55,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0457,USR52F53F6E,correo_outlook; hardware_pc,251,Cerrada fuera de plazo,Critica,Cerrada,2025-03-12 19:20:53,2025-03-12 17:21:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0458,USR69E792EA,accesos_permisos; onedrive_sharepoint,221,Cerrada fuera de plazo,Media,Cerrada,2024-08-07 15:33:06,2024-08-07 07:46:43,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0459,USR0B78A90D,perifericos,128,Solucionada,Critica,Cerrada,2025-03-25 15:21:00,2025-03-25 14:23:34,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0460,USR85DFFE97,correo_outlook; hardware_pc; instalacion_software,328,Cerrada fuera de plazo,Baja,Cerrada,2024-07-02 10:37:40,2024-07-01 11:21:53,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0461,USR5167C3AF,accesos_permisos; correo_outlook; hardware_pc,229,Solucionada,Critica,Cerrada,2024-07-12 10:25:39,2024-07-11 13:05:21,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0462,USR8DBA0BB8,software_analisis; correo_outlook; instalacion_software,235,Solucionada,Alta,Cerrada,2024-06-12 07:49:40,2024-06-07 09:55:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0463,USRA4ACCCEB,ingreso; contrasena_desbloqueo; correo_outlook; microsoft_365; instalacion_software,246,Solucionada,Media,Cerrada,2025-04-24 17:11:26,2025-04-24 09:31:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0464,USRCB488FDF,software_analisis,54,Solucionada,Baja,Cerrada,2025-03-17 04:01:43,2025-03-13 16:42:48,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0465,USR62B42A60,vpn; contrasena_desbloqueo; accesos_permisos,303,Solucionada,Media,Cerrada,2024-06-25 14:15:10,2024-06-24 16:24:42,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0466,USR977A44A5,microsoft_365; licenciamiento,202,Solucionada,Media,Cerrada,2024-09-04 08:08:59,2024-09-03 10:43:08,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0467,USR98987765,paz_y_salvo; retiro; erp_corporativo; correo_outlook; hardware_pc,498,Cerrada fuera de plazo,Alta,Cerrada,2024-12-04 15:11:46,2024-12-03 15:55:34,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0468,USRDF826D73,onedrive_sharepoint; hardware_pc,401,Solucionada,Media,Cerrada,2024-11-27 09:40:26,2024-11-26 14:39:05,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0469,USR232BBF0A,instalacion_software,111,Solucionada,Baja,Cerrada,2025-03-17 02:05:56,2025-03-13 10:29:14,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0470,USR98987765,paz_y_salvo; retiro; erp_corporativo; correo_outlook,308,Cerrada fuera de plazo,Alta,Cerrada,2024-12-03 08:14:08,2024-11-29 07:36:22,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0471,USR76FE1527,ingreso; erp_corporativo; correo_outlook; hardware_pc,546,Cerrada fuera de plazo,Alta,Cerrada,2024-12-02 23:22:10,2024-11-22 18:31:53,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0472,USR028AEEBA,reportes_regulatorios; instalacion_software,157,Solucionada,Media,Cerrada,2024-07-24 16:57:00,2024-07-23 18:45:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0473,USRFFDAAF93,hardware_pc; perifericos; prestamo_equipo,179,Solucionada,Media,Cerrada,2025-03-20 14:46:45,2025-03-19 08:00:16,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0474,USRDAB37926,hardware_pc; herramientas_generales,126,Solucionada,Baja,Cerrada,2024-12-04 10:08:24,2024-12-03 10:31:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0475,USR92A2DC62,software_analisis,187,Solucionada,Baja,Cerrada,2024-08-15 09:01:49,2024-08-14 10:26:20,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0476,USR9A60B429,accesos_permisos,295,Solucionada,Media,Cerrada,2025-05-14 11:16:04,2025-05-13 12:45:48,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0477,USR2D9AFDC0,correo_outlook; hardware_pc,213,Solucionada,Media,Cerrada,2025-05-06 16:37:29,2025-05-06 08:42:13,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0478,USR42B65B28,instalacion_software,69,Solucionada,Media,Cerrada,2025-04-08 16:19:25,2025-04-07 16:56:29,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0479,USRB9EB858B,erp_corporativo; instalacion_software,103,Solucionada,Baja,Cerrada,2024-08-01 03:49:49,2024-07-16 13:06:07,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0480,USREB09D3E5,mfa_authenticator; contrasena_desbloqueo,38,Solucionada,Alta,Cerrada,2024-08-12 19:21:22,2024-08-09 17:06:04,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0481,USR86C10574,hardware_pc; prestamo_equipo,43,Solucionada,Media,Cerrada,2024-08-13 15:57:18,2024-08-12 07:59:35,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0482,USR2BE6F638,accesos_permisos; correo_outlook; hardware_pc,443,Solucionada,Alta,Cerrada,2024-05-28 05:40:39,2024-05-24 11:58:55,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0483,USRB159DA06,vpn; acceso_remoto; accesos_permisos; erp_corporativo; instalacion_software,290,Solucionada,Media,Cerrada,2025-05-21 07:06:38,2025-05-20 09:54:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0484,USRDF826D73,software_analisis; instalacion_software,66,Solucionada,Alta,Cerrada,2024-05-30 04:46:28,2024-05-27 17:02:43,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0485,USR2EFF64BB,correo_outlook,216,Solucionada,Alta,Cerrada,2024-11-27 11:21:09,2024-11-26 14:53:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0486,USRADA295EC,software_analisis; perifericos,275,Cerrada fuera de plazo,Baja,Cerrada,2024-06-19 10:42:54,2024-06-18 15:37:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0487,USRF14AEB04,hardware_pc,399,Cerrada fuera de plazo,Critica,Cerrada,2025-03-06 10:34:59,2025-03-06 08:36:35,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0488,USRBF75C0DE,hardware_pc; instalacion_software,109,Solucionada,Alta,Cerrada,2024-06-21 07:14:28,2024-06-20 10:26:20,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0489,USRBD5C16E3,instalacion_software; herramientas_generales,136,Solucionada,Media,Cerrada,2025-04-18 15:20:53,2025-04-18 08:24:12,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0490,USR028AEEBA,perifericos; prestamo_equipo,98,Solucionada,Baja,Cerrada,2024-08-28 07:57:42,2024-08-27 11:20:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0491,USR98987765,paz_y_salvo; retiro; erp_corporativo; correo_outlook,304,Solucionada,Alta,Cerrada,2024-11-05 09:37:25,2024-10-31 16:25:51,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0492,USRDAB37926,correo_outlook; hardware_pc,255,Solucionada,Alta,Cerrada,2024-11-07 16:19:43,2024-11-06 16:55:55,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0493,USR2BE6F638,microsoft_365; hardware_pc,199,Solucionada,Media,Cerrada,2024-07-31 14:40:05,2024-07-25 16:45:46,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0494,USRED7DD18F,erp_corporativo; instalacion_software,144,Solucionada,Baja,Cerrada,2024-09-12 17:08:42,2024-09-11 10:33:54,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0495,USRD5E517D4,accesos_permisos; software_analisis; microsoft_365; herramientas_generales,244,Solucionada,Media,Cerrada,2024-10-10 00:32:28,2024-10-01 10:31:09,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0496,USR2D9AFDC0,vpn,127,Solucionada,Media,Cerrada,2024-07-03 12:30:03,2024-07-02 15:49:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0497,USR74545508,perifericos,105,Solucionada,Media,Cerrada,2024-12-06 21:30:16,2024-11-15 09:54:33,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0498,USR0FCBD2B9,software_analisis,265,Solucionada,Alta,Cerrada,2024-08-28 20:47:19,2024-08-22 17:12:53,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0499,USR69E792EA,hardware_pc,50,Solucionada,Alta,Cerrada,2024-06-20 10:30:04,2024-06-17 10:57:20,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0500,USR55DE8B31,vpn; contrasena_desbloqueo; accesos_permisos,277,Solucionada,Media,Cerrada,2024-05-28 09:45:31,2024-05-27 11:04:00,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0501,USR45B329B2,microsoft_365,173,Solucionada,Media,Cerrada,2024-09-16 08:42:06,2024-09-13 11:28:07,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0502,USR2D50EF37,contrasena_desbloqueo; hardware_pc,90,Solucionada,Media,Cerrada,2024-10-14 16:46:31,2024-10-14 09:38:52,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0503,USR0FCBD2B9,software_analisis,173,Solucionada,Alta,Cerrada,2024-08-22 12:03:26,2024-08-20 17:09:45,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0504,USRCE5DE37D,microsoft_365; perifericos,128,Solucionada,Media,Cerrada,2024-06-19 15:20:55,2024-06-18 15:51:39,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0505,USRCB0213E4,correo_outlook; instalacion_software,167,Solucionada,Alta,Cerrada,2024-08-14 08:43:55,2024-08-13 11:12:39,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0506,USR3FEDC06D,correo_outlook,97,Solucionada,Media,Cerrada,2025-04-25 16:44:10,2025-04-22 12:22:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0507,USR98987765,red_wifi; accesos_permisos; correo_outlook; hardware_pc,1056,Solucionada,Media,Cerrada,2024-10-09 09:34:55,2024-10-08 08:34:59,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0508,USR9ACE2FC1,onedrive_sharepoint,106,Solucionada,Media,Cerrada,2025-05-07 12:05:50,2025-05-06 15:37:21,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0509,USR59D799B0,software_analisis; licenciamiento,263,Solucionada,Baja,Cerrada,2024-08-28 18:49:51,2024-08-20 15:30:36,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0510,USR6581A8B0,erp_corporativo; hardware_pc; instalacion_software,261,Solucionada,Baja,Cerrada,2024-08-21 03:10:08,2024-08-16 09:58:29,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0511,USR0CBE1CD0,correo_outlook,232,Solucionada,Critica,Cerrada,2024-08-28 14:39:47,2024-08-23 15:21:05,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0512,USRB82E39AA,accesos_permisos; correo_outlook; hardware_pc,258,Solucionada,Media,Cerrada,2024-08-08 14:03:43,2024-08-07 16:27:08,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0513,USR2E252EF5,accesos_permisos; onedrive_sharepoint,229,Solucionada,Media,Cerrada,2024-07-12 12:49:38,2024-07-11 11:46:36,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0514,USR596FD1F5,accesos_permisos; licenciamiento,532,Solucionada,Baja,Cerrada,2024-12-18 13:30:43,2024-12-17 09:37:02,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0515,USRAB775AC1,onedrive_sharepoint; hardware_pc,326,Solucionada,Media,Cerrada,2025-02-05 10:57:52,2025-02-04 16:01:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0516,USR46DCBAEA,contrasena_desbloqueo,130,Solucionada,Media,Cerrada,2025-04-22 17:28:02,2025-04-22 10:25:51,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0517,USR27FC9DAB,microsoft_365,317,Solucionada,Media,Cerrada,2024-09-11 12:27:40,2024-09-10 14:30:54,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0518,USR161C2DD7,hardware_pc; instalacion_software,142,Solucionada,Media,Cerrada,2024-12-19 08:24:47,2024-12-18 11:13:04,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0519,USR45B329B2,correo_outlook,136,Solucionada,Media,Cerrada,2024-06-28 16:44:39,2024-06-28 09:09:04,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0520,USR86C10574,hardware_pc,22,Solucionada,Alta,Cerrada,2025-01-02 11:46:55,2025-01-02 08:50:38,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0521,USRB82E39AA,accesos_permisos; onedrive_sharepoint; hardware_pc,381,Solucionada,Media,Cerrada,2024-07-30 16:44:43,2024-07-30 09:35:49,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0522,USRD2AA17D4,perifericos; prestamo_equipo,143,Solucionada,Media,Cerrada,2025-04-25 11:16:27,2025-04-22 10:56:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0523,USR22A00CE5,hardware_pc; prestamo_equipo,369,Solucionada,Media,Cerrada,2024-10-14 15:54:25,2024-09-26 14:56:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0524,USR1D8074B0,software_analisis; licenciamiento,350,Solucionada,Media,Cerrada,2025-04-02 14:01:28,2025-04-01 16:09:41,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0525,USR2AE325A9,hardware_pc; instalacion_software,34,Solucionada,Baja,Cerrada,2025-03-14 15:33:02,2025-03-13 14:52:33,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0526,USR0FCBD2B9,hardware_pc,578,Solucionada,Alta,Cerrada,2024-08-28 03:32:58,2024-08-17 14:42:33,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0527,USR55DE8B31,reportes_regulatorios; instalacion_software,39,Solucionada,Media,Cerrada,2024-08-21 13:49:04,2024-08-20 16:16:09,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0528,USRAD4A6C5C,ingreso; correo_outlook; hardware_pc; licenciamiento,270,Solucionada,Media,Cerrada,2024-08-28 08:04:50,2024-08-27 11:36:33,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0529,USR73E33862,hardware_pc; perifericos; prestamo_equipo,169,Solucionada,Baja,Cerrada,2024-05-29 13:54:54,2024-05-28 08:15:03,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0530,USRDCCB6F43,red_wifi; acceso_remoto; accesos_permisos; instalacion_software,324,Solucionada,Baja,Cerrada,2024-10-22 10:41:34,2024-10-21 15:47:16,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0531,USRC0164963,hardware_pc,263,Solucionada,Baja,Cerrada,2024-10-23 11:47:46,2024-10-22 12:34:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0532,USR688C913D,correo_outlook,309,Solucionada,Critica,Cerrada,2024-11-29 19:47:46,2024-11-29 14:01:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0533,USRBF5B1348,contrasena_desbloqueo,140,Solucionada,Media,Cerrada,2024-09-25 15:14:35,2024-09-25 07:49:54,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0534,USRD2AA17D4,accesos_permisos,183,Solucionada,Alta,Cerrada,2024-08-05 09:08:49,2024-08-02 15:32:42,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0535,USRF14AEB04,hardware_pc,324,Cerrada fuera de plazo,Media,Cerrada,2025-04-28 15:11:38,2025-04-28 06:39:55,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0536,USRE55B3F8C,accesos_permisos; microsoft_365; onedrive_sharepoint,472,Solucionada,Media,Cerrada,2025-03-12 15:39:37,2025-03-12 07:37:16,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0537,USRA9483903,accesos_permisos; correo_outlook,305,Solucionada,Critica,Cerrada,2024-10-22 17:31:51,2024-10-12 10:37:15,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0538,USR967334BE,erp_corporativo,216,Solucionada,Media,Cerrada,2024-09-16 15:22:53,2024-09-16 07:56:22,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0539,USR7733755D,vpn,158,Solucionada,Media,Cerrada,2024-07-25 09:53:01,2024-07-24 10:55:29,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0540,USR8F413D08,ingreso; software_analisis,221,Solucionada,Critica,Cerrada,2024-11-06 08:03:42,2024-11-04 08:22:37,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0541,USR596FD1F5,mfa_authenticator; contrasena_desbloqueo,158,Solucionada,Media,Cerrada,2025-05-07 12:34:43,2025-05-06 14:56:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0542,USR2AAF54E1,ingreso; vpn,135,Solucionada,Media,Cerrada,2024-05-28 11:08:50,2024-05-27 12:03:18,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0543,USR1BF6B120,acceso_remoto; hardware_pc,841,Solucionada,Baja,Cerrada,2024-08-20 13:20:10,2024-08-19 17:01:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0544,USR89E2276D,vpn; red_wifi,75,Solucionada,Media,Cerrada,2024-10-31 07:49:05,2024-10-30 09:10:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0545,USRA28AA913,accesos_permisos; correo_outlook; hardware_pc,213,Cerrada fuera de plazo,Media,Cerrada,2025-01-03 07:05:38,2025-01-02 10:34:08,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0546,USRB8D51F92,accesos_permisos; correo_outlook,172,Solucionada,Media,Cerrada,2025-04-30 12:25:57,2025-04-23 12:10:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0547,USRDDFB0752,accesos_permisos; software_analisis; correo_outlook; instalacion_software,431,Solucionada,Baja,Cerrada,2024-09-20 14:29:46,2024-09-19 08:21:02,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0548,USREB6C3BC5,ingreso; correo_outlook,62,Solucionada,Critica,Cerrada,2024-08-19 20:33:50,2024-08-19 14:16:39,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0549,USRAD4A6C5C,accesos_permisos,362,Cerrada fuera de plazo,Media,Cerrada,2024-12-09 12:18:42,2024-12-06 17:21:07,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0550,USR93C4FAB5,correo_outlook; hardware_pc,114,Solucionada,Media,Cerrada,2024-10-11 10:04:08,2024-10-08 09:52:10,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0551,USRF31A69F3,microsoft_365; herramientas_generales,228,Solucionada,Media,Cerrada,2025-03-07 10:49:44,2025-03-06 13:16:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0552,USR31381FF4,instalacion_software,60,Solucionada,Media,Cerrada,2025-03-17 13:39:07,2025-03-14 12:46:02,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0553,USRA4822BD8,backup; hardware_pc,188,Solucionada,Alta,Cerrada,2024-12-20 10:09:42,2024-12-19 12:52:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0554,USR6663ED4C,perifericos,134,Solucionada,Media,Cerrada,2024-11-11 09:42:46,2024-11-08 10:48:18,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0555,USR68C2938E,hardware_pc,55,Solucionada,Alta,Cerrada,2024-08-13 12:32:44,2024-08-12 15:04:30,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0556,USRCB488FDF,contrasena_desbloqueo,139,Solucionada,Media,Cerrada,2025-04-02 09:54:52,2025-04-01 14:34:00,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0557,USR1D63BFC9,perifericos; prestamo_equipo,111,Cerrada fuera de plazo,Media,Cerrada,2025-04-18 09:22:27,2025-04-17 10:49:19,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0558,USRE55B3F8C,hardware_pc,101,Solucionada,Critica,Cerrada,2024-06-24 05:32:15,2024-06-21 08:34:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0559,USR2EFF64BB,instalacion_software,56,Solucionada,Media,Cerrada,2025-03-20 16:31:00,2025-03-20 09:31:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0560,USR223C5493,reportes_regulatorios; instalacion_software,46,Solucionada,Media,Cerrada,2024-11-19 17:07:29,2024-11-19 09:06:46,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0561,USR93C4FAB5,correo_outlook,158,Solucionada,Critica,Cerrada,2024-07-17 16:42:21,2024-07-17 10:21:38,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0562,USR688C913D,vpn; accesos_permisos,191,Solucionada,Critica,Cerrada,2024-09-27 17:09:16,2024-09-27 10:56:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0563,USR898E48EE,reportes_regulatorios; instalacion_software,83,Solucionada,Media,Cerrada,2024-12-27 10:48:05,2024-12-26 15:15:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0564,USRBB927120,accesos_permisos; herramientas_generales,95,Solucionada,Baja,Cerrada,2025-03-12 15:56:23,2025-03-11 11:44:59,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0565,USR397F746E,ingreso; correo_outlook; hardware_pc,1103,Solucionada,Alta,Cerrada,2025-02-06 09:29:24,2025-01-30 15:07:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0566,USRBFA94AFA,acceso_remoto; accesos_permisos; erp_corporativo; instalacion_software,530,Solucionada,Critica,Cerrada,2025-03-28 11:31:20,2025-03-28 09:34:13,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0567,USRC05CDD5F,erp_corporativo; instalacion_software,109,Solucionada,Baja,Cerrada,2024-09-17 09:41:40,2024-09-13 09:20:39,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0568,USRE55B3F8C,software_analisis; microsoft_365; hardware_pc,170,Solucionada,Baja,Cerrada,2024-06-07 11:29:52,2024-06-06 15:34:45,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0569,USR3BCC97D7,hardware_pc,23,Solucionada,Media,Cerrada,2025-02-14 08:02:47,2025-02-13 11:38:07,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0570,USRCB488FDF,correo_outlook,104,Solucionada,Critica,Cerrada,2025-02-12 14:04:01,2025-02-10 10:54:18,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0571,USR52F53F6E,software_analisis; correo_outlook,982,Cerrada fuera de plazo,Media,Cerrada,2024-12-11 11:43:43,2024-12-10 12:27:02,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0572,USR488BDCA0,vpn,164,Solucionada,Media,Cerrada,2025-05-09 16:24:46,2025-05-09 08:41:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0573,USR1D8074B0,software_analisis; correo_outlook; licenciamiento,148,No Vencida,Media,Abierta,2025-05-23 16:11:23,2025-05-22 14:27:43,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0574,USR2BE6F638,instalacion_software; herramientas_generales,159,Solucionada,Media,Cerrada,2025-05-13 15:42:25,2025-05-12 17:04:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0575,USR8434B0D2,correo_outlook; hardware_pc; perifericos,481,Solucionada,Media,Cerrada,2025-03-05 10:38:49,2025-02-26 10:51:04,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0576,USR22D2001E,ingreso; vpn; red_wifi; accesos_permisos; erp_corporativo,330,Solucionada,Media,Cerrada,2025-04-16 20:05:06,2025-04-16 08:29:59,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0577,USR0F126C76,correo_outlook,403,Solucionada,Critica,Cerrada,2024-09-17 18:32:35,2024-09-17 12:10:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0578,USRFED3AAAA,hardware_pc; perifericos,89,Solucionada,Media,Cerrada,2024-12-12 15:40:51,2024-12-12 07:40:12,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0579,USRF14AEB04,red_wifi; accesos_permisos,85,Solucionada,Media,Cerrada,2024-08-28 10:26:14,2024-08-27 14:13:56,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0580,USRB9EB858B,hardware_pc; perifericos,296,Solucionada,Alta,Cerrada,2025-01-04 01:01:21,2024-12-25 16:48:44,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0581,USR9381C4EE,contrasena_desbloqueo,282,Solucionada,Media,Cerrada,2024-08-13 12:23:41,2024-08-12 15:05:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0582,USRC52261E8,hardware_pc,255,Solucionada,Media,Cerrada,2024-07-19 10:15:55,2024-07-16 09:53:10,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0583,USRD5A06473,software_analisis; microsoft_365,114,Solucionada,Media,Cerrada,2025-02-05 14:29:47,2025-02-04 16:16:49,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0584,USR14710D23,accesos_permisos; impresora,168,Solucionada,Alta,Cerrada,2025-01-07 10:17:35,2025-01-06 16:01:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0585,USR0C73A3A3,software_analisis,82,Solucionada,Baja,Cerrada,2024-08-02 04:59:47,2024-07-30 11:40:10,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0586,USR8787D1A3,instalacion_software,175,Solucionada,Baja,Cerrada,2024-06-18 15:46:39,2024-06-17 16:11:35,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0587,USRDF826D73,correo_outlook; seguridad_intune,248,Solucionada,Critica,Cerrada,2024-06-18 08:51:04,2024-06-17 11:57:01,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0588,USR98987765,paz_y_salvo; retiro; correo_outlook,250,Cerrada fuera de plazo,Alta,Cerrada,2024-12-03 02:21:48,2024-11-29 14:38:11,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0589,USR65705620,reportes_regulatorios; instalacion_software,233,Solucionada,Baja,Cerrada,2024-10-01 15:10:27,2024-10-01 07:54:07,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0590,USR9650377B,correo_outlook; microsoft_365,184,Solucionada,Media,Cerrada,2024-08-06 11:32:54,2024-08-05 15:25:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0591,USR2E0CB942,contrasena_desbloqueo,82,Solucionada,Media,Cerrada,2024-06-21 10:43:57,2024-06-20 15:08:26,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0592,USR870F8952,hardware_pc; seguridad_intune,113,Solucionada,Critica,Cerrada,2024-07-25 21:02:36,2024-07-18 09:14:50,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0593,USR7FB79F03,software_analisis; instalacion_software; licenciamiento,185,Cerrada fuera de plazo,Baja,Cerrada,2024-12-09 07:29:04,2024-12-06 12:34:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0594,USRDAB37926,vpn; accesos_permisos; hardware_pc,218,Solucionada,Media,Cerrada,2024-07-09 14:47:43,2024-07-08 16:29:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0595,USRFED3AAAA,vpn; acceso_remoto; erp_corporativo,93,No Vencida,Media,Abierta,2025-05-22 15:43:48,2025-05-22 08:53:46,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0596,USR397F746E,accesos_permisos; correo_outlook,103,Solucionada,Critica,Cerrada,2024-08-28 17:52:23,2024-08-27 09:17:10,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0597,USRE36992DB,vpn; red_wifi; accesos_permisos,118,Solucionada,Media,Cerrada,2024-06-25 09:13:46,2024-06-24 12:22:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0598,USR6BD6CDB8,hardware_pc,151,Solucionada,Media,Cerrada,2025-01-09 10:57:07,2025-01-08 15:21:25,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0599,USRC305ABA6,software_analisis,131,Solucionada,Baja,Cerrada,2024-08-13 14:21:33,2024-08-12 10:00:44,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0600,USR5FEB6FD7,hardware_pc,177,Solucionada,Alta,Cerrada,2024-10-18 07:07:29,2024-10-14 10:54:36,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0601,USRD2626CCA,hardware_pc; seguridad_intune,280,Solucionada,Critica,Cerrada,2024-08-12 07:59:34,2024-08-09 09:48:17,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0602,USR38940012,microsoft_365,148,Cerrada fuera de plazo,Media,Cerrada,2024-11-20 11:52:03,2024-11-19 14:42:16,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0603,USRB928FBDE,software_analisis; licenciamiento,201,Solucionada,Alta,Cerrada,2024-07-02 09:10:39,2024-06-28 10:38:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0604,USRD2AA17D4,impresora,116,Solucionada,Media,Cerrada,2024-09-09 16:17:06,2024-09-09 09:19:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0605,USR51CD77F8,instalacion_software,67,Cerrada fuera de plazo,Baja,Cerrada,2024-10-17 08:08:50,2024-10-14 08:56:33,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0606,USR53E99612,accesos_permisos; erp_corporativo,158,Solucionada,Media,Cerrada,2025-03-17 06:57:19,2025-03-14 11:45:43,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0607,USRDF826D73,correo_outlook,29,Solucionada,Critica,Cerrada,2025-03-27 16:15:52,2025-03-26 10:56:24,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0608,USR488BDCA0,accesos_permisos; microsoft_365; instalacion_software,720,Solucionada,Media,Cerrada,2025-03-28 10:14:08,2025-03-27 14:57:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0609,USRDF826D73,correo_outlook; hardware_pc; seguridad_intune,677,Solucionada,Media,Cerrada,2024-07-30 04:27:46,2024-07-23 15:32:28,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0610,USRA2C4FD7E,contrasena_desbloqueo; accesos_permisos; correo_outlook; onedrive_sharepoint,367,Solucionada,Media,Cerrada,2024-07-11 11:06:15,2024-07-10 13:56:00,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0611,USR1A3276DF,vpn; accesos_permisos; hardware_pc,393,Cerrada fuera de plazo,Media,Cerrada,2025-05-02 16:01:39,2025-05-02 09:01:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0612,USR22D2001E,ingreso; vpn; red_wifi; accesos_permisos; erp_corporativo,356,Solucionada,Media,Cerrada,2024-08-05 15:53:47,2024-08-02 15:37:55,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0613,USR03CB39D9,vpn; red_wifi; accesos_permisos,222,Solucionada,Media,Cerrada,2024-07-08 15:50:16,2024-07-08 08:43:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0614,USR9381C4EE,impresora,177,Solucionada,Alta,Cerrada,2024-12-03 05:13:21,2024-11-06 15:28:11,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0615,USRFD0538CC,red_wifi; accesos_permisos; instalacion_software,394,Solucionada,Media,Cerrada,2024-08-05 05:38:45,2024-07-31 12:14:15,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0616,USR9B6F52B2,software_analisis; microsoft_365; hardware_pc; instalacion_software,666,Solucionada,Baja,Cerrada,2024-12-02 12:07:24,2024-11-30 11:49:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0617,USR85DFFE97,instalacion_software,135,Solucionada,Media,Cerrada,2025-03-26 09:01:42,2025-03-25 10:20:04,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0618,USR77CD9B36,software_analisis; instalacion_software,133,Cerrada fuera de plazo,Baja,Cerrada,2024-05-28 06:36:52,2024-05-27 10:22:37,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0619,USR89E2276D,vpn; red_wifi,166,Solucionada,Media,Cerrada,2024-09-25 16:34:06,2024-09-25 08:46:18,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0620,USRFC2D6CA0,reportes_regulatorios; instalacion_software,57,Solucionada,Media,Cerrada,2024-11-27 15:53:05,2024-11-26 16:28:01,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0621,USRD2AA17D4,hardware_pc; impresora; instalacion_software,120,Solucionada,Media,Cerrada,2025-05-22 10:50:24,2025-05-21 15:17:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0622,USRCEF00DA3,contrasena_desbloqueo,164,Solucionada,Media,Cerrada,2025-05-22 11:10:33,2025-05-21 14:44:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0623,USR4CBF80E6,microsoft_365; hardware_pc,431,Solucionada,Media,Cerrada,2025-05-08 17:34:40,2025-05-08 10:51:41,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0624,USRBC5DD6CA,accesos_permisos; onedrive_sharepoint,230,Solucionada,Media,Cerrada,2024-07-10 15:58:01,2024-07-10 08:42:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0625,USR5F746A05,red_wifi; hardware_pc,132,Cerrada fuera de plazo,Alta,Cerrada,2024-09-05 15:59:19,2024-09-05 08:22:46,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0626,USR10652731,correo_outlook,97,Cerrada fuera de plazo,Critica,Cerrada,2024-08-13 22:16:04,2024-08-13 16:43:09,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0627,USRCAB34860,correo_outlook,202,Solucionada,Critica,Cerrada,2024-12-11 14:15:35,2024-12-11 08:25:53,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0628,USR1A071523,perifericos,104,Solucionada,Media,Cerrada,2025-05-20 08:10:51,2025-05-09 10:37:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0629,USR26CE0A10,hardware_pc; prestamo_equipo,141,Solucionada,Media,Cerrada,2024-07-24 16:28:21,2024-07-23 10:21:44,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0630,USRB159DA06,vpn; acceso_remoto,107,Solucionada,Media,Cerrada,2024-07-01 13:14:43,2024-06-28 15:22:54,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0631,USRC305ABA6,herramientas_generales,48,Solucionada,Media,Cerrada,2024-10-10 08:48:18,2024-10-09 08:42:37,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0632,USRD8E69BB9,perifericos,44,Solucionada,Media,Cerrada,2025-01-11 07:21:25,2024-12-12 09:23:02,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0633,USR52DD18E2,accesos_permisos,182,Solucionada,Alta,Cerrada,2024-06-25 17:26:26,2024-06-24 17:55:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0634,USRA00338C8,mfa_authenticator; accesos_permisos; correo_outlook; onedrive_sharepoint,399,Solucionada,Alta,Cerrada,2024-12-26 10:58:43,2024-12-25 18:00:39,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0635,USR9B6F52B2,software_analisis,181,Solucionada,Baja,Cerrada,2024-11-04 17:15:21,2024-11-02 09:14:44,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0636,USR8434B0D2,correo_outlook; hardware_pc,399,Solucionada,Alta,Cerrada,2025-02-26 16:55:14,2025-02-26 11:37:43,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0637,USR1D8074B0,software_analisis; correo_outlook; hardware_pc; licenciamiento,971,Solucionada,Media,Cerrada,2025-04-17 14:47:16,2025-04-16 17:25:51,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0638,USR65CEDD8B,microsoft_365; hardware_pc,168,Solucionada,Baja,Cerrada,2024-06-07 18:22:14,2024-06-06 16:16:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0639,USRE28778AB,accesos_permisos; onedrive_sharepoint,87,Solucionada,Media,Cerrada,2024-07-18 15:29:32,2024-07-18 07:57:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0640,USR13EDE783,correo_outlook; instalacion_software,403,Solucionada,Critica,Cerrada,2024-08-19 15:14:41,2024-08-19 09:17:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0641,USR0130B0CA,ingreso; accesos_permisos; erp_corporativo; correo_outlook; hardware_pc,870,Solucionada,Media,Cerrada,2024-08-13 13:46:43,2024-08-12 16:52:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0642,USR58B8FA73,vpn; contrasena_desbloqueo; accesos_permisos; hardware_pc,378,Solucionada,Media,Cerrada,2024-12-13 08:54:44,2024-12-12 10:04:25,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0643,USRBC6F2DD6,hardware_pc; perifericos,366,Solucionada,Media,Cerrada,2025-05-13 22:39:43,2025-05-12 09:49:38,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0644,USR9CBE6B3D,vpn; hardware_pc,394,Solucionada,Baja,Cerrada,2024-08-07 16:50:54,2024-08-06 08:29:01,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0645,USR8A70DC27,microsoft_365; hardware_pc,478,Solucionada,Media,Cerrada,2024-08-28 22:13:50,2024-08-13 12:22:33,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0646,USRADA295EC,accesos_permisos; software_analisis,266,Solucionada,Media,Cerrada,2024-05-24 10:52:32,2024-05-23 15:39:25,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0647,USR6C063F88,vpn; accesos_permisos,186,Solucionada,Media,Cerrada,2024-12-02 10:52:53,2024-11-29 16:23:43,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0648,USRA00338C8,reportes_regulatorios; instalacion_software,179,Solucionada,Media,Cerrada,2025-03-26 10:12:50,2025-03-25 12:19:26,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0649,USR06692223,hardware_pc; instalacion_software; herramientas_generales,255,Solucionada,Media,Cerrada,2025-03-26 17:57:31,2025-03-26 10:07:19,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0650,USRF91A2F97,hardware_pc; instalacion_software,341,Cerrada fuera de plazo,Media,Cerrada,2025-04-03 15:14:06,2025-04-03 08:13:23,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0651,USR95AB8F84,hardware_pc,126,Solucionada,Media,Cerrada,2024-10-15 20:44:26,2024-09-12 14:06:49,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0652,USR4D1DDF79,hardware_pc; instalacion_software,184,Cerrada fuera de plazo,Baja,Cerrada,2024-08-29 12:33:50,2024-08-28 13:20:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0653,USR8F413D08,correo_outlook; hardware_pc,82,Solucionada,Critica,Cerrada,2024-07-17 15:42:37,2024-07-16 10:07:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0654,USR9ACE2FC1,reportes_regulatorios; instalacion_software,137,Solucionada,Media,Cerrada,2024-08-02 09:46:55,2024-08-01 10:57:59,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0655,USR0130B0CA,ingreso; vpn; red_wifi; accesos_permisos; correo_outlook; hardware_pc,359,Cerrada fuera de plazo,Media,Cerrada,2024-12-19 09:36:37,2024-12-18 11:55:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0656,USRD7BA54A1,hardware_pc; perifericos,270,Solucionada,Media,Cerrada,2025-03-12 11:09:26,2025-03-11 11:50:56,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0657,USRD2AA17D4,,92,Solucionada,Media,Cerrada,2025-05-22 10:34:35,2025-05-21 15:30:26,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0658,USR10652731,onedrive_sharepoint; instalacion_software,127,Solucionada,Media,Cerrada,2025-01-03 17:47:14,2025-01-03 10:00:19,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0659,USRFED3AAAA,acceso_remoto; hardware_pc,163,Solucionada,Media,Cerrada,2024-06-18 19:07:28,2024-06-12 15:51:29,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0660,USRCB0213E4,hardware_pc,365,Solucionada,Alta,Cerrada,2024-08-03 05:11:12,2024-07-08 12:17:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0661,USR45B329B2,perifericos; prestamo_equipo,87,Solucionada,Baja,Cerrada,2024-05-29 11:51:11,2024-05-28 07:42:25,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0662,USR63E4D920,vpn; red_wifi; accesos_permisos; instalacion_software,457,Solucionada,Media,Cerrada,2025-04-17 12:20:36,2025-04-16 12:52:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0663,USRABC69EA4,erp_corporativo; instalacion_software,197,Solucionada,Baja,Cerrada,2024-08-27 14:59:17,2024-08-22 16:13:56,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0664,USR6BCD10DE,microsoft_365; perifericos,167,Solucionada,Media,Cerrada,2024-12-19 16:15:57,2024-12-19 08:33:20,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0665,USR847309C5,software_analisis,162,Solucionada,Baja,Cerrada,2024-06-10 07:08:52,2024-06-07 11:10:50,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0666,USR10652731,correo_outlook,67,Solucionada,Media,Cerrada,2024-08-26 15:42:58,2024-08-26 07:54:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0667,USRDF826D73,software_analisis; hardware_pc,71,Solucionada,Baja,Cerrada,2024-06-07 16:53:51,2024-06-07 08:54:59,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0668,USR14D85C2C,vpn,120,Solucionada,Media,Cerrada,2024-07-19 11:55:18,2024-07-18 14:58:12,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0669,USRD8E69BB9,perifericos,53,Solucionada,Alta,Cerrada,2024-12-24 05:35:20,2024-12-12 09:48:16,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0670,USR3100F667,reportes_regulatorios; instalacion_software,27,Solucionada,Media,Cerrada,2024-12-12 16:49:02,2024-12-12 08:45:09,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0671,USREAAD80B3,vpn; red_wifi; erp_corporativo; instalacion_software,279,Solucionada,Media,Cerrada,2024-11-05 09:32:27,2024-11-04 13:14:49,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0672,USRF8D0D2EE,perifericos,94,Solucionada,Media,Cerrada,2025-04-28 09:27:28,2025-04-18 09:02:15,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0673,USR753F03BF,microsoft_365; perifericos,40,Solucionada,Media,Cerrada,2024-07-19 11:47:48,2024-07-18 11:43:45,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0674,USRA4822BD8,software_analisis; correo_outlook; licenciamiento,192,Solucionada,Media,Cerrada,2024-09-03 11:04:23,2024-09-02 08:56:16,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0675,USRD84AE1CF,acceso_remoto; accesos_permisos; erp_corporativo,193,Solucionada,Media,Cerrada,2024-07-24 05:01:55,2024-07-22 09:15:51,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0676,USR52DD18E2,reportes_regulatorios; instalacion_software,27,Solucionada,Media,Cerrada,2024-10-28 16:24:03,2024-10-28 08:50:24,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0677,USR95AB8F84,microsoft_365,130,Cerrada fuera de plazo,Media,Cerrada,2024-08-20 16:26:23,2024-08-20 08:21:34,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0678,USR29BE125A,vpn; accesos_permisos,70,Solucionada,Media,Cerrada,2024-08-19 13:44:43,2024-08-16 10:56:20,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0679,USR48F5855F,perifericos,249,Solucionada,Media,Cerrada,2024-07-25 13:20:17,2024-07-24 08:02:22,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0680,USR984E5090,mfa_authenticator; accesos_permisos,38,Solucionada,Alta,Cerrada,2024-07-18 06:44:58,2024-07-17 09:38:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0681,USR956CC485,backup,102,Solucionada,Alta,Cerrada,2024-10-14 21:40:50,2024-10-01 11:02:16,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0682,USRF23B3C02,contrasena_desbloqueo; hardware_pc,180,Solucionada,Critica,Cerrada,2024-09-03 16:01:48,2024-09-03 10:18:03,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0683,USR397F746E,ingreso; correo_outlook; hardware_pc,1020,Cerrada fuera de plazo,Alta,Cerrada,2024-11-25 14:17:40,2024-11-22 17:53:06,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0684,USR89E2276D,mfa_authenticator; accesos_permisos; microsoft_365; instalacion_software,285,Solucionada,Alta,Cerrada,2024-09-10 13:50:43,2024-09-09 16:32:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0685,USR5167C3AF,accesos_permisos; correo_outlook,252,Cerrada fuera de plazo,Media,Cerrada,2024-07-18 09:49:57,2024-07-17 08:38:09,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0686,USR95AB8F84,software_analisis,73,Cerrada fuera de plazo,Baja,Cerrada,2024-09-13 14:48:26,2024-09-12 09:21:04,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0687,USRCB0213E4,software_analisis,73,Solucionada,Baja,Cerrada,2024-08-27 14:04:51,2024-08-26 09:46:29,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0688,USR45B329B2,correo_outlook,167,Solucionada,Alta,Cerrada,2024-11-27 12:30:03,2024-11-26 13:33:46,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0689,USR6B089894,accesos_permisos,234,Solucionada,Media,Cerrada,2024-07-25 08:52:56,2024-07-24 11:07:13,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0690,USR4905D3D2,microsoft_365,135,Solucionada,Media,Cerrada,2025-05-02 17:29:55,2025-05-02 11:22:16,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0691,USRF15F7532,instalacion_software,77,Solucionada,Media,Cerrada,2025-04-24 09:12:25,2025-04-23 10:46:11,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0692,USRAD4A6C5C,perifericos,171,Solucionada,Media,Cerrada,2025-01-08 17:37:40,2024-12-18 14:57:51,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0693,USR6BD6CDB8,vpn; red_wifi; accesos_permisos,207,Solucionada,Media,Cerrada,2024-07-15 05:08:23,2024-07-12 12:29:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0694,USRF1FE52FA,hardware_pc; perifericos,166,Solucionada,Media,Cerrada,2024-09-27 20:22:05,2024-09-18 16:38:44,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0695,USRDF826D73,microsoft_365; onedrive_sharepoint; seguridad_intune,1584,Solucionada,Baja,Cerrada,2024-09-17 06:32:45,2024-09-09 21:26:22,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0696,USRAD4A6C5C,correo_outlook; herramientas_generales,362,Solucionada,Critica,Cerrada,2025-03-21 10:07:04,2025-03-19 18:01:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0697,USRAD4A6C5C,vpn; erp_corporativo,582,Solucionada,Baja,Cerrada,2025-01-03 16:20:17,2025-01-02 17:07:52,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0698,USRA9483903,accesos_permisos; correo_outlook,261,Solucionada,Critica,Cerrada,2024-09-26 07:30:28,2024-09-17 17:48:46,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0699,USR2E0CB942,software_analisis,51,Solucionada,Baja,Cerrada,2024-09-30 04:00:45,2024-09-27 10:37:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0700,USR3BCC97D7,perifericos,143,Solucionada,Baja,Cerrada,2024-12-04 18:02:31,2024-12-04 09:58:06,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0701,USRE36992DB,hardware_pc; instalacion_software,548,Solucionada,Baja,Cerrada,2024-06-21 13:58:40,2024-06-13 17:48:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0702,USR10652731,,124,Solucionada,Baja,Cerrada,2024-06-20 10:35:26,2024-06-19 10:50:56,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0703,USR3B5D8F21,backup; accesos_permisos,176,Solucionada,Alta,Cerrada,2024-09-19 12:40:02,2024-09-16 10:36:26,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0704,USR25C26ED9,acceso_remoto; accesos_permisos; erp_corporativo,282,Solucionada,Media,Cerrada,2024-09-03 09:45:52,2024-09-02 13:14:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0705,USR97E058C0,instalacion_software; herramientas_generales,117,Solucionada,Baja,Cerrada,2025-02-07 06:38:05,2025-02-05 14:44:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0706,USRA84AB316,correo_outlook,103,Solucionada,Critica,Cerrada,2024-12-28 00:06:14,2024-12-23 15:48:02,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0707,USRFD9BEC06,microsoft_365; instalacion_software; licenciamiento,196,Solucionada,Media,Cerrada,2024-12-24 07:59:04,2024-12-23 10:43:26,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0708,USR385DC8CE,red_wifi; accesos_permisos; correo_outlook,151,Solucionada,Media,Cerrada,2024-06-19 04:54:24,2024-06-12 14:57:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0709,USR27FC9DAB,correo_outlook; hardware_pc,300,Solucionada,Critica,Cerrada,2024-09-26 10:04:54,2024-09-25 10:49:20,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0710,USR2F28F152,contrasena_desbloqueo,53,Solucionada,Media,Cerrada,2024-10-21 16:22:21,2024-10-21 08:25:13,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0711,USRD35CBD29,accesos_permisos; correo_outlook,76,No Vencida,Media,Abierta,2025-05-23 08:43:34,2025-05-22 11:34:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0712,USR14DA1E53,accesos_permisos; software_analisis; hardware_pc; instalacion_software,561,Solucionada,Alta,Cerrada,2024-08-23 10:59:18,2024-08-22 16:05:30,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0713,USRC2E516E0,hardware_pc,192,Solucionada,Alta,Cerrada,2024-09-18 04:24:42,2024-09-12 11:01:18,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0714,USRC63F5FC5,accesos_permisos; onedrive_sharepoint,189,Solucionada,Media,Cerrada,2024-09-24 16:47:49,2024-09-24 09:08:31,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0715,USR617413E9,,71,Solucionada,Baja,Cerrada,2024-10-23 08:17:25,2024-10-22 10:22:49,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0716,USRF14AEB04,perifericos; prestamo_equipo,100,Solucionada,Baja,Cerrada,2024-10-15 14:03:24,2024-10-14 07:52:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0717,USRDF826D73,hardware_pc; seguridad_intune,242,Solucionada,Critica,Cerrada,2024-08-12 08:36:57,2024-08-06 09:02:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0718,USRDF826D73,software_analisis; correo_outlook; microsoft_365; licenciamiento,835,Solucionada,Media,Cerrada,2024-10-11 11:49:27,2024-09-30 10:41:12,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0719,USR5223A0C1,accesos_permisos; onedrive_sharepoint,288,Solucionada,Media,Cerrada,2024-09-09 15:29:11,2024-09-09 08:34:25,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0720,USR223C5493,acceso_remoto; contrasena_desbloqueo; accesos_permisos,78,Solucionada,Media,Cerrada,2024-08-07 16:51:41,2024-08-07 09:13:14,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0721,USR688C913D,erp_corporativo; microsoft_365; hardware_pc; instalacion_software,1142,Solucionada,Media,Cerrada,2025-03-10 13:52:16,2025-03-07 11:57:25,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0722,USR2D50EF37,hardware_pc; instalacion_software,80,Solucionada,Media,Cerrada,2025-04-01 07:33:56,2025-03-31 09:46:48,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0723,USRF23B3C02,contrasena_desbloqueo,101,Solucionada,Media,Cerrada,2024-06-24 18:48:54,2024-06-21 17:32:35,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0724,USR2C6C547A,mfa_authenticator,72,Solucionada,Critica,Cerrada,2024-06-18 16:06:42,2024-06-18 10:12:38,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0725,USR52FED823,contrasena_desbloqueo; accesos_permisos; hardware_pc,185,Solucionada,Media,Cerrada,2025-05-08 16:51:51,2025-05-08 09:39:22,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0726,USREC03EFC6,hardware_pc,123,Solucionada,Media,Cerrada,2024-07-31 17:00:43,2024-07-31 09:26:10,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0727,USRDCCB6F43,accesos_permisos,491,Solucionada,Media,Cerrada,2024-10-17 07:33:29,2024-10-16 10:42:10,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0728,USR0FCBD2B9,reportes_regulatorios; hardware_pc,385,Solucionada,Alta,Cerrada,2024-12-17 12:48:54,2024-12-11 15:23:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0729,USR48F5855F,ingreso; mfa_authenticator,169,Solucionada,Alta,Cerrada,2024-09-26 15:39:58,2024-09-25 16:34:24,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0730,USR52DD18E2,perifericos,28,Solucionada,Media,Cerrada,2024-11-28 16:11:21,2024-11-28 08:46:26,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0731,USRBB927120,microsoft_365; instalacion_software,106,Solucionada,Baja,Cerrada,2024-11-12 16:22:53,2024-11-12 08:19:55,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0732,USR9CBE6B3D,microsoft_365; hardware_pc,219,Solucionada,Media,Cerrada,2024-10-09 17:43:47,2024-09-20 10:29:19,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0733,USR2D50EF37,hardware_pc; perifericos,503,Solucionada,Alta,Cerrada,2024-11-14 01:30:36,2024-10-30 12:59:35,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0734,USR98987765,ingreso; erp_corporativo; correo_outlook; hardware_pc,1088,Solucionada,Alta,Cerrada,2024-11-06 17:14:30,2024-11-04 08:29:14,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0735,USR0FCAF2C9,accesos_permisos; erp_corporativo; hardware_pc; instalacion_software,165,Cerrada fuera de plazo,Baja,Cerrada,2024-08-28 16:34:44,2024-08-28 08:42:31,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0736,USR397F746E,red_wifi; prestamo_equipo,24,Solucionada,Media,Cerrada,2024-12-16 15:34:21,2024-12-12 10:46:38,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0737,USRBF5B1348,instalacion_software,55,Solucionada,Baja,Cerrada,2025-03-20 07:24:47,2025-03-18 14:42:14,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0738,USRA9483903,correo_outlook,91,Solucionada,Media,Cerrada,2024-10-15 12:28:06,2024-10-11 11:35:02,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0739,USRFC2D6CA0,reportes_regulatorios; instalacion_software,79,Solucionada,Baja,Cerrada,2024-06-03 10:02:13,2024-05-31 15:23:02,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0740,USR45B329B2,perifericos; prestamo_equipo,83,Solucionada,Baja,Cerrada,2024-07-22 07:05:36,2024-07-18 07:48:18,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0741,USR1E1978D4,erp_corporativo; instalacion_software,106,Solucionada,Baja,Cerrada,2024-12-19 06:11:13,2024-12-17 12:23:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0742,USR2E0CB942,onedrive_sharepoint; instalacion_software,118,Solucionada,Media,Cerrada,2025-05-08 14:26:21,2025-05-01 10:13:38,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0743,USRDF826D73,software_analisis; licenciamiento,128,Solucionada,Baja,Cerrada,2024-06-18 13:01:12,2024-06-17 15:44:37,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0744,USR4D1DDF79,contrasena_desbloqueo,163,Solucionada,Media,Cerrada,2025-03-20 15:21:20,2025-03-20 08:05:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0745,USRF58A9BC8,reportes_regulatorios; instalacion_software,312,Solucionada,Media,Cerrada,2024-08-02 17:55:28,2024-08-02 09:54:48,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0746,USRE7CC837C,hardware_pc,354,Solucionada,Media,Cerrada,2024-08-19 10:44:39,2024-08-09 14:23:49,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0747,USR14710D23,red_wifi; hardware_pc; prestamo_equipo,107,Solucionada,Baja,Cerrada,2024-12-17 09:20:14,2024-12-05 08:26:33,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0748,USR5874E365,software_analisis; impresora; herramientas_generales,46,Vencida,Media,Nueva,2025-05-23 14:57:55,2025-05-21 15:28:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0749,USR03CB39D9,reportes_regulatorios; instalacion_software,132,Solucionada,Media,Cerrada,2024-08-01 07:20:07,2024-07-31 10:27:41,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0750,USR85DFFE97,reportes_regulatorios; instalacion_software,144,Solucionada,Baja,Cerrada,2024-10-01 16:44:16,2024-10-01 09:20:41,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0751,USR09A43C43,contrasena_desbloqueo; accesos_permisos; correo_outlook,196,Solucionada,Media,Cerrada,2025-03-20 11:15:10,2025-03-19 08:35:12,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0752,USRD2AA17D4,hardware_pc; impresora,130,Solucionada,Alta,Cerrada,2024-06-20 08:12:50,2024-06-19 11:50:15,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0753,USR84CDAE28,microsoft_365,291,Solucionada,Alta,Cerrada,2024-06-13 12:14:55,2024-06-12 14:21:49,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0754,USR2E252EF5,correo_outlook,27,Solucionada,Baja,Cerrada,2025-03-21 15:22:59,2025-03-20 17:16:03,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0755,USR4B88CAEB,vpn; contrasena_desbloqueo,200,Solucionada,Media,Cerrada,2024-09-16 12:28:45,2024-09-13 14:50:26,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0756,USR847309C5,software_analisis,84,Solucionada,Alta,Cerrada,2024-06-10 06:10:48,2024-06-07 10:05:43,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0757,USRA65FF645,accesos_permisos; erp_corporativo; correo_outlook,382,Solucionada,Baja,Cerrada,2024-10-09 11:46:15,2024-10-02 15:51:59,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0758,USR1BF28929,reportes_regulatorios; instalacion_software,174,Solucionada,Media,Cerrada,2025-03-10 18:35:31,2025-03-07 16:39:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0759,USRF1DFD803,accesos_permisos,340,Solucionada,Media,Cerrada,2024-07-31 17:18:02,2024-07-31 10:00:32,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0760,USR45B329B2,microsoft_365,23,Cerrada fuera de plazo,Critica,Cerrada,2024-09-13 18:31:14,2024-09-13 12:35:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0761,USRB75CDAD1,perifericos; prestamo_equipo,285,Cerrada fuera de plazo,Baja,Cerrada,2024-07-18 16:24:24,2024-07-18 08:53:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0762,USR0CBE1CD0,hardware_pc; instalacion_software,277,Solucionada,Media,Cerrada,2024-07-23 06:52:01,2024-07-19 17:07:14,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0763,USRD5E517D4,hardware_pc; instalacion_software,107,Solucionada,Alta,Cerrada,2024-08-27 12:41:29,2024-08-26 15:53:01,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0764,USR98987765,mfa_authenticator,193,Solucionada,Media,Cerrada,2025-04-21 14:32:47,2025-04-18 10:57:53,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0765,USR12006705,red_wifi; software_analisis; correo_outlook; hardware_pc,225,Solucionada,Baja,Cerrada,2024-12-26 20:40:36,2024-12-19 17:12:21,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0766,USRDF826D73,software_analisis; instalacion_software,96,Solucionada,Alta,Cerrada,2024-05-30 17:09:19,2024-05-30 09:38:55,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0767,USR45B329B2,ingreso; erp_corporativo; correo_outlook,89,Solucionada,Media,Cerrada,2024-09-30 12:38:20,2024-09-28 09:22:45,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0768,USRD35CBD29,accesos_permisos; correo_outlook,128,Solucionada,Critica,Cerrada,2024-07-30 10:25:05,2024-07-29 09:25:34,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0769,USR726D2C95,ingreso; accesos_permisos; correo_outlook; microsoft_365,180,Solucionada,Media,Cerrada,2025-04-17 16:35:32,2025-04-16 08:02:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0770,USR5D6EC799,accesos_permisos; correo_outlook; hardware_pc,628,Solucionada,Media,Cerrada,2024-06-11 17:26:59,2024-06-11 09:39:56,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0771,USR10652731,correo_outlook,159,Solucionada,Alta,Cerrada,2024-08-08 18:19:08,2024-08-08 09:47:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0772,USR688C913D,vpn,240,Solucionada,Media,Cerrada,2024-07-29 16:23:48,2024-07-29 08:56:51,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0773,USR45E66F02,,211,Solucionada,Media,Cerrada,2024-07-02 06:57:51,2024-07-01 10:33:42,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0774,USR46B1D267,accesos_permisos,181,Solucionada,Media,Cerrada,2025-04-11 14:46:15,2025-04-10 16:31:53,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0775,USR6E511155,microsoft_365; licenciamiento,381,Solucionada,Alta,Cerrada,2024-08-27 10:02:23,2024-08-26 12:01:38,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0776,USRE54343A1,onedrive_sharepoint,272,Solucionada,Alta,Cerrada,2025-03-28 20:49:41,2025-03-27 11:23:24,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0777,USRA65FF645,hardware_pc; instalacion_software,791,Solucionada,Alta,Cerrada,2024-12-11 06:27:31,2024-11-27 15:33:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0778,USR55DE8B31,reportes_regulatorios; instalacion_software,96,Solucionada,Media,Cerrada,2024-12-25 09:59:40,2024-12-24 11:29:04,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0779,USR397F746E,ingreso; correo_outlook; hardware_pc,978,Solucionada,Alta,Cerrada,2024-12-09 04:14:21,2024-12-03 11:38:08,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0780,USRCE5DE37D,ingreso; contrasena_desbloqueo; hardware_pc,243,Cerrada fuera de plazo,Media,Cerrada,2024-07-24 17:27:10,2024-07-24 10:13:41,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0781,USRA9483903,instalacion_software,48,Solucionada,Media,Cerrada,2024-10-15 05:07:39,2024-10-12 10:56:00,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0782,USREF5050EB,microsoft_365; hardware_pc; perifericos,692,Solucionada,Media,Cerrada,2024-12-24 19:04:09,2024-12-13 13:23:45,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0783,USRE28778AB,ingreso; vpn,86,Solucionada,Media,Cerrada,2024-07-17 09:58:22,2024-07-16 12:23:12,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0784,USRFA0EC85C,ingreso; software_analisis,203,Solucionada,Critica,Cerrada,2024-11-06 09:12:34,2024-11-04 08:25:35,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0785,USRE39DDDAC,software_analisis; hardware_pc; instalacion_software,324,Solucionada,Alta,Cerrada,2024-08-26 06:28:38,2024-08-20 15:27:41,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0786,USR37D7EB3D,accesos_permisos; onedrive_sharepoint; instalacion_software,288,Solucionada,Alta,Cerrada,2024-06-21 08:13:25,2024-06-20 10:29:21,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0787,USR0C73A3A3,correo_outlook; hardware_pc,108,Solucionada,Critica,Cerrada,2025-03-19 15:55:31,2025-03-19 10:24:44,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0788,USR385DC8CE,correo_outlook; licenciamiento; herramientas_generales,473,Solucionada,Baja,Cerrada,2025-03-05 08:31:55,2025-02-27 18:52:45,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0789,USR68C2938E,vpn; accesos_permisos; perifericos,284,Solucionada,Media,Cerrada,2024-12-24 11:58:16,2024-12-23 11:25:24,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0790,USRE55B3F8C,microsoft_365,251,Solucionada,Media,Cerrada,2024-08-12 14:42:45,2024-08-09 14:45:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0791,USR5D6EC799,accesos_permisos; software_analisis; microsoft_365; hardware_pc,372,Solucionada,Media,Cerrada,2024-08-07 10:29:54,2024-08-06 11:50:09,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0792,USR232BBF0A,instalacion_software,177,Solucionada,Baja,Cerrada,2024-07-09 13:04:10,2024-07-08 15:34:19,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0793,USRCE5DE37D,accesos_permisos; correo_outlook,383,Cerrada fuera de plazo,Media,Cerrada,2024-08-28 04:45:34,2024-08-26 08:24:22,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0794,USR109A24CF,microsoft_365,95,Solucionada,Media,Cerrada,2024-07-23 12:31:23,2024-07-22 15:02:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0795,USRC83C388C,perifericos; prestamo_equipo,243,Solucionada,Baja,Cerrada,2024-11-07 11:49:47,2024-11-05 09:12:18,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0796,USR581FA800,mfa_authenticator; contrasena_desbloqueo,53,Solucionada,Alta,Cerrada,2024-06-24 13:14:05,2024-06-21 14:59:34,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0797,USRF1DFD803,hardware_pc; instalacion_software; herramientas_generales,625,Solucionada,Baja,Cerrada,2025-03-20 14:15:34,2025-03-17 16:25:07,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0798,USR4B95D0AC,correo_outlook,66,Solucionada,Critica,Cerrada,2024-08-07 14:25:08,2024-08-07 08:50:18,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0799,USRC5A6CAC9,hardware_pc,55,Solucionada,Alta,Cerrada,2024-08-27 15:18:47,2024-08-27 08:19:04,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0800,USRCEF00DA3,ingreso; software_analisis,382,Cerrada fuera de plazo,Critica,Cerrada,2024-11-04 04:42:13,2024-11-03 22:17:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0801,USR311C82CA,accesos_permisos,399,Solucionada,Media,Cerrada,2024-10-29 16:25:55,2024-10-29 09:03:16,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0802,USRC110A0CD,contrasena_desbloqueo,143,Solucionada,Media,Cerrada,2024-12-13 10:59:41,2024-12-12 11:26:01,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0803,USRA664D02C,instalacion_software,117,Solucionada,Media,Cerrada,2025-04-30 15:48:12,2025-04-30 08:20:44,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0804,USR75384C59,perifericos,67,Solucionada,Media,Cerrada,2025-01-09 07:41:31,2024-12-12 10:12:20,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0805,USR14D85C2C,microsoft_365; hardware_pc; perifericos,240,Solucionada,Media,Cerrada,2024-07-22 17:11:58,2024-07-22 09:20:44,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0806,USR3A0723AC,accesos_permisos; software_analisis; hardware_pc,540,Cerrada fuera de plazo,Media,Cerrada,2025-04-17 16:19:52,2025-04-17 08:52:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0807,USRA9483903,instalacion_software,62,Solucionada,Baja,Cerrada,2024-10-10 14:39:49,2024-10-09 18:05:15,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0808,USR6BD6CDB8,instalacion_software,160,Solucionada,Baja,Cerrada,2024-07-09 12:13:20,2024-07-08 15:57:33,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0809,USR5167C3AF,accesos_permisos,239,Solucionada,Media,Cerrada,2024-07-10 07:46:22,2024-07-09 10:48:49,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0810,USR5F199B89,herramientas_generales,82,Solucionada,Media,Cerrada,2025-03-24 15:58:29,2025-03-20 13:14:33,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0811,USRFBCA4A4D,prestamo_equipo,83,Solucionada,Baja,Cerrada,2024-08-29 12:35:23,2024-08-27 08:15:26,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0812,USREAAD80B3,acceso_remoto; instalacion_software,366,Solucionada,Media,Cerrada,2024-07-15 07:11:22,2024-07-12 14:47:44,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0813,USRCEF00DA3,mfa_authenticator,119,No Vencida,Media,Abierta,2025-05-22 13:08:11,2025-05-21 14:55:19,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0814,USRAD3C6FD5,software_analisis; instalacion_software; licenciamiento,237,Solucionada,Alta,Cerrada,2024-05-29 15:45:02,2024-05-29 07:52:37,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0815,USRE468E5E3,hardware_pc,112,Solucionada,Alta,Cerrada,2024-09-04 06:48:48,2024-09-03 10:30:13,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0816,USRCEFC8676,accesos_permisos; onedrive_sharepoint,274,Solucionada,Media,Cerrada,2024-07-19 12:30:03,2024-07-18 16:15:03,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0817,USR16B9C520,erp_corporativo; instalacion_software,281,Solucionada,Baja,Cerrada,2025-03-10 11:21:25,2025-03-06 14:53:33,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0818,USRC52261E8,accesos_permisos,541,Cerrada fuera de plazo,Alta,Cerrada,2024-07-30 17:09:54,2024-07-29 20:50:38,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0819,USRE4C710B2,instalacion_software,379,Solucionada,Baja,Cerrada,2025-02-20 15:32:56,2025-02-19 10:08:12,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0820,USR14DA1E53,correo_outlook; instalacion_software,119,Solucionada,Alta,Cerrada,2024-08-06 16:28:27,2024-08-06 09:22:45,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0821,USR732F06FF,vpn; accesos_permisos,250,Solucionada,Critica,Cerrada,2024-09-27 16:44:45,2024-09-27 11:01:16,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0822,USR9CE5AA45,correo_outlook; hardware_pc; instalacion_software; herramientas_generales,195,Solucionada,Baja,Cerrada,2025-03-06 07:22:29,2025-03-04 15:21:01,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0823,USR223C5493,instalacion_software,24,Solucionada,Baja,Cerrada,2024-09-18 07:57:24,2024-09-17 09:42:08,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0824,USR1A071523,accesos_permisos,203,Solucionada,Media,Cerrada,2024-08-09 06:57:19,2024-08-07 11:31:53,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0825,USR8566EEF1,onedrive_sharepoint,38,Solucionada,Media,Cerrada,2025-01-09 09:18:18,2025-01-08 08:43:43,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0826,USRB3C31835,hardware_pc,36,Solucionada,Alta,Cerrada,2024-12-12 17:11:37,2024-12-11 10:07:09,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0827,USR09A43C43,hardware_pc; perifericos,222,Solucionada,Alta,Cerrada,2024-11-14 18:32:53,2024-11-08 10:42:25,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0828,USR6BCD10DE,accesos_permisos,162,Solucionada,Baja,Cerrada,2024-07-31 08:27:17,2024-07-30 11:23:21,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0829,USRA1599C25,hardware_pc; perifericos; prestamo_equipo,117,Cerrada fuera de plazo,Baja,Cerrada,2024-09-04 08:58:09,2024-09-03 12:09:39,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0830,USREDF6B189,hardware_pc; instalacion_software; licenciamiento; herramientas_generales,369,Solucionada,Media,Cerrada,2025-04-04 14:36:44,2025-04-03 16:34:56,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0831,USRD4DD9BA3,software_analisis; correo_outlook; instalacion_software,139,Solucionada,Alta,Cerrada,2024-07-25 11:04:42,2024-07-23 17:16:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0832,USRAD4A6C5C,ingreso; hardware_pc; licenciamiento,239,Solucionada,Media,Cerrada,2024-09-16 05:05:47,2024-09-13 10:19:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0833,USR9B6F52B2,software_analisis; microsoft_365; instalacion_software,127,Solucionada,Media,Cerrada,2024-08-21 06:31:38,2024-08-19 17:04:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0834,USR5167C3AF,accesos_permisos,171,Cerrada fuera de plazo,Media,Cerrada,2024-06-19 11:56:33,2024-06-18 14:29:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0835,USR9CBE6B3D,hardware_pc; prestamo_equipo,96,Solucionada,Media,Cerrada,2024-11-28 14:24:55,2024-11-27 10:39:49,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0836,USRF3276A80,accesos_permisos; correo_outlook; instalacion_software,263,Solucionada,Media,Cerrada,2025-04-30 15:53:33,2025-04-30 08:08:12,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0837,USRFED3AAAA,acceso_remoto; erp_corporativo,121,Solucionada,Media,Cerrada,2024-06-03 11:03:10,2024-05-31 15:42:21,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0838,USR98987765,paz_y_salvo; retiro; correo_outlook,285,Solucionada,Alta,Cerrada,2024-11-05 11:21:50,2024-10-31 09:37:29,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0839,USR2E0CB942,accesos_permisos,79,Solucionada,Media,Cerrada,2024-09-26 11:53:35,2024-09-25 15:02:34,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0840,USR9FBB198C,contrasena_desbloqueo,144,Solucionada,Media,Cerrada,2024-07-12 09:16:08,2024-07-11 11:34:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0841,USR74AC80CB,erp_corporativo; instalacion_software,322,Solucionada,Baja,Cerrada,2024-12-25 10:18:40,2024-12-23 17:18:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0842,USR93C4FAB5,ingreso; correo_outlook; hardware_pc,510,Solucionada,Alta,Cerrada,2024-11-25 21:34:25,2024-11-22 16:11:15,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0843,USR5F746A05,instalacion_software,149,Solucionada,Baja,Cerrada,2025-02-13 16:12:48,2025-02-12 08:30:23,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0844,USR410A7089,red_wifi; hardware_pc,180,Solucionada,Alta,Cerrada,2024-06-06 17:29:04,2024-06-06 08:02:44,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0845,USR9CBE6B3D,hardware_pc,128,Solucionada,Media,Cerrada,2024-08-16 16:47:12,2024-08-16 08:48:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0846,USRAD4A6C5C,accesos_permisos; correo_outlook,336,Solucionada,Media,Cerrada,2024-08-12 12:00:24,2024-08-09 10:25:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0847,USR21B5659C,reportes_regulatorios; instalacion_software,23,Solucionada,Media,Cerrada,2024-10-25 14:19:01,2024-10-24 17:11:52,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0848,USRAF08EF93,contrasena_desbloqueo; software_analisis; correo_outlook,438,Solucionada,Baja,Cerrada,2024-08-29 12:33:55,2024-08-26 08:23:00,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0849,USRF15F7532,acceso_remoto; accesos_permisos; erp_corporativo,61,Solucionada,Media,Cerrada,2024-07-03 13:01:12,2024-07-02 15:47:04,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0850,USR0CBE1CD0,correo_outlook; hardware_pc,88,Solucionada,Critica,Cerrada,2024-08-16 17:35:58,2024-08-16 11:56:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0851,USRC305ABA6,software_analisis; microsoft_365,112,Solucionada,Media,Cerrada,2024-11-06 14:16:45,2024-11-04 12:21:53,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0852,USR31381FF4,erp_corporativo; instalacion_software,117,Solucionada,Baja,Cerrada,2024-11-13 17:15:02,2024-11-12 17:42:19,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0853,USR8787D1A3,software_analisis; instalacion_software,192,Solucionada,Alta,Cerrada,2024-09-13 15:22:08,2024-09-11 16:40:24,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0854,USRD2F38FF9,mfa_authenticator; contrasena_desbloqueo; correo_outlook,245,Solucionada,Media,Cerrada,2024-09-03 16:47:23,2024-09-03 09:21:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0855,USR2D50EF37,hardware_pc; prestamo_equipo,169,Solucionada,Media,Cerrada,2024-07-23 14:47:25,2024-07-22 08:31:13,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0856,USR0C73A3A3,hardware_pc,216,Solucionada,Alta,Cerrada,2024-08-23 17:11:17,2024-08-21 12:29:45,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0857,USRE1DA2B6D,contrasena_desbloqueo; accesos_permisos,589,Solucionada,Critica,Cerrada,2024-09-19 14:37:27,2024-09-19 08:50:48,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0858,USR93C4FAB5,backup; microsoft_365; hardware_pc,319,Solucionada,Media,Cerrada,2025-05-08 14:09:20,2025-05-07 17:21:59,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0859,USRD84AE1CF,acceso_remoto; accesos_permisos; erp_corporativo,243,Solucionada,Media,Cerrada,2024-08-08 13:01:23,2024-08-07 15:05:43,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0860,USR2D50EF37,paz_y_salvo; retiro; erp_corporativo,406,Cerrada fuera de plazo,Alta,Cerrada,2024-11-22 18:03:49,2024-11-21 15:44:56,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0861,USRBF5B1348,,30,Solucionada,Alta,Cerrada,2024-11-29 12:48:02,2024-11-28 14:42:48,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0862,USR204022BC,correo_outlook,140,Solucionada,Critica,Cerrada,2025-03-12 17:08:31,2025-03-12 15:12:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0863,USR2E0CB942,software_analisis,14,Solucionada,Baja,Cerrada,2024-08-13 13:43:05,2024-08-09 16:46:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0864,USR90B8154B,contrasena_desbloqueo,42,Solucionada,Media,Cerrada,2024-09-24 16:55:02,2024-09-24 09:03:41,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0865,USR3C35D777,vpn; red_wifi; contrasena_desbloqueo; accesos_permisos,170,Solucionada,Media,Cerrada,2025-04-14 11:59:50,2025-04-11 16:53:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0866,USRE1DA2B6D,instalacion_software; herramientas_generales,180,Solucionada,Baja,Cerrada,2024-11-08 10:07:12,2024-11-07 10:22:23,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0867,USR1E1978D4,hardware_pc,254,Solucionada,Alta,Cerrada,2024-12-20 07:47:42,2024-12-18 16:24:36,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0868,USRE91588AE,instalacion_software,120,Solucionada,Media,Cerrada,2025-04-30 08:23:44,2025-04-29 10:41:38,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0869,USRDCCB6F43,accesos_permisos; correo_outlook,195,Cerrada fuera de plazo,Media,Cerrada,2024-12-19 10:10:27,2024-12-18 11:30:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0870,USR8566EEF1,hardware_pc,127,Solucionada,Baja,Cerrada,2024-12-22 17:53:09,2024-12-03 09:45:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0871,USR1A410151,correo_outlook,199,Solucionada,Media,Cerrada,2025-05-21 09:38:45,2025-05-20 13:16:00,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0872,USR74545508,microsoft_365,79,Solucionada,Media,Cerrada,2024-10-30 11:21:22,2024-10-29 15:21:14,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0873,USRD7BA54A1,,139,Solucionada,Critica,Cerrada,2025-03-12 10:46:50,2025-03-12 09:26:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0874,USR3545FDCC,perifericos,117,Solucionada,Media,Cerrada,2025-01-10 11:50:04,2025-01-08 13:20:46,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0875,USRA41B5E75,contrasena_desbloqueo; accesos_permisos,210,Solucionada,Media,Cerrada,2024-09-18 16:07:58,2024-09-18 08:32:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0876,USR3F3AA77A,ingreso; contrasena_desbloqueo; accesos_permisos; instalacion_software,292,Solucionada,Media,Cerrada,2024-07-22 16:32:12,2024-07-22 09:13:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0877,USR14D85C2C,onedrive_sharepoint,264,Solucionada,Media,Cerrada,2025-04-18 11:13:50,2025-04-17 16:08:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0878,USRCB488FDF,instalacion_software; herramientas_generales,70,Solucionada,Media,Cerrada,2025-04-23 17:53:09,2025-04-21 17:07:52,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0879,USRABC69EA4,vpn; instalacion_software,67,Solucionada,Baja,Cerrada,2025-03-21 13:25:31,2025-03-19 17:08:31,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0880,USR9377E95F,microsoft_365,181,Solucionada,Critica,Cerrada,2024-10-30 10:34:43,2024-10-29 12:59:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0881,USR9377E95F,reportes_regulatorios; instalacion_software,139,Solucionada,Media,Cerrada,2024-10-29 12:02:12,2024-10-28 15:34:04,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0882,USRF953BC37,instalacion_software,64,Solucionada,Alta,Cerrada,2025-01-07 07:59:42,2025-01-06 14:25:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0883,USR2E0CB942,accesos_permisos; onedrive_sharepoint,178,Solucionada,Alta,Cerrada,2024-12-30 18:40:36,2024-12-17 09:18:06,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0884,USR1D8074B0,software_analisis; correo_outlook; licenciamiento,407,Solucionada,Alta,Cerrada,2024-09-10 12:18:29,2024-09-09 12:19:16,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0885,USR9A60B429,accesos_permisos,179,Solucionada,Media,Cerrada,2025-05-13 17:56:46,2025-05-13 10:13:35,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0886,USRDF826D73,hardware_pc; seguridad_intune,158,Solucionada,Media,Cerrada,2024-09-03 15:41:08,2024-09-03 08:14:58,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0887,USR1EC8647F,hardware_pc,51,Solucionada,Alta,Cerrada,2024-10-18 17:17:43,2024-10-15 08:35:07,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0888,USR7FB79F03,red_wifi; hardware_pc,142,Solucionada,Alta,Cerrada,2025-03-18 14:07:52,2025-03-18 08:56:45,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0889,USR5A2035AD,reportes_regulatorios,284,Solucionada,Media,Cerrada,2024-08-05 09:35:56,2024-08-02 14:14:51,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0890,USR21B0C9E9,instalacion_software,191,Solucionada,Media,Cerrada,2025-04-18 10:37:40,2025-04-17 14:41:42,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0891,USR0F126C76,correo_outlook,344,Solucionada,Critica,Cerrada,2024-10-22 19:59:34,2024-10-14 08:43:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0892,USRA84AB316,vpn; perifericos,266,Solucionada,Media,Cerrada,2025-05-20 15:28:15,2025-05-20 09:27:31,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0893,USR1FF453EC,perifericos,83,Solucionada,Baja,Cerrada,2024-09-12 16:03:55,2024-09-11 17:45:37,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0894,USRC5A6CAC9,mfa_authenticator; contrasena_desbloqueo; accesos_permisos; correo_outlook; hardware_pc; instalacion_software,1561,Solucionada,Media,Cerrada,2025-05-15 21:26:18,2025-05-09 17:17:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0895,USR29F8EE34,correo_outlook,221,Solucionada,Alta,Cerrada,2024-08-30 09:09:59,2024-08-29 11:39:02,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0896,USRF8D0D2EE,instalacion_software; herramientas_generales,35,Solucionada,Media,Cerrada,2025-04-18 15:54:52,2025-04-18 08:58:53,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0897,USR62257992,contrasena_desbloqueo; hardware_pc,118,Solucionada,Alta,Cerrada,2024-12-12 12:59:25,2024-12-11 10:31:33,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0898,USR038083C1,vpn; contrasena_desbloqueo; accesos_permisos; erp_corporativo; correo_outlook; instalacion_software,408,Solucionada,Alta,Cerrada,2024-09-30 11:19:30,2024-09-27 11:49:12,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0899,USRC05CDD5F,instalacion_software; herramientas_generales,94,Solucionada,Media,Cerrada,2025-01-09 15:06:09,2025-01-08 16:13:08,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0900,USRD2AA17D4,erp_corporativo,163,Solucionada,Baja,Cerrada,2024-12-20 04:22:18,2024-12-12 13:03:51,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0901,USR6BCD10DE,accesos_permisos; correo_outlook; hardware_pc,150,Solucionada,Media,Cerrada,2024-11-20 16:01:27,2024-11-20 08:26:25,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0902,USR618A1303,contrasena_desbloqueo,148,Solucionada,Media,Cerrada,2025-04-23 10:34:40,2025-04-22 12:58:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0903,USR4BCEB648,perifericos,76,Solucionada,Media,Cerrada,2024-12-05 15:25:58,2024-12-05 08:27:48,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0904,USR52F53F6E,mfa_authenticator,65,Solucionada,Alta,Cerrada,2024-08-12 15:59:33,2024-08-12 08:20:31,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0905,USR617413E9,hardware_pc; instalacion_software,118,Solucionada,Alta,Cerrada,2025-01-08 11:52:12,2025-01-08 07:52:30,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0906,USR2D50EF37,paz_y_salvo; retiro; erp_corporativo,525,Cerrada fuera de plazo,Alta,Cerrada,2024-11-22 19:16:02,2024-11-21 16:22:10,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0907,USRDF826D73,onedrive_sharepoint; hardware_pc,367,Solucionada,Media,Cerrada,2024-11-27 09:57:35,2024-11-26 13:57:35,Correo electronico,Mesa de Ayuda N1,AGT_01
+TKT-0908,USR617413E9,software_analisis,197,Solucionada,Alta,Cerrada,2024-08-13 14:56:47,2024-08-09 16:44:38,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0909,USREFCAED63,mfa_authenticator,57,Solucionada,Alta,Cerrada,2025-03-03 14:39:09,2025-03-03 09:22:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0910,USR2BE6F638,instalacion_software; herramientas_generales,182,Solucionada,Media,Cerrada,2025-05-13 16:39:38,2025-05-13 10:11:17,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0911,USR48F5855F,perifericos,249,Solucionada,Media,Cerrada,2024-08-01 07:52:35,2024-07-30 15:42:49,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0912,USR2E0CB942,accesos_permisos; hardware_pc,112,Solucionada,Alta,Cerrada,2024-08-19 07:57:12,2024-08-15 08:17:46,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0913,USR98987765,paz_y_salvo; retiro; correo_outlook,308,Cerrada fuera de plazo,Alta,Cerrada,2024-11-15 13:54:01,2024-11-13 08:51:27,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0914,USR27FC9DAB,hardware_pc; herramientas_generales,75,Solucionada,Baja,Cerrada,2025-03-12 15:46:42,2025-03-11 08:45:53,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0915,USR1BF6B120,ingreso; vpn; acceso_remoto,179,Solucionada,Media,Cerrada,2024-06-07 17:24:00,2024-06-07 09:28:58,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0916,USRC5A6CAC9,hardware_pc; prestamo_equipo,29,Solucionada,Baja,Cerrada,2024-12-18 07:44:22,2024-12-06 08:17:45,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0917,USR0FCBD2B9,mfa_authenticator,34,Solucionada,Alta,Cerrada,2024-12-11 08:02:09,2024-12-10 10:28:29,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0918,USR9650377B,software_analisis,43,Solucionada,Baja,Cerrada,2025-01-08 13:23:39,2025-01-06 17:22:23,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0919,USR2CA7E11F,contrasena_desbloqueo; microsoft_365,124,Solucionada,Media,Cerrada,2024-06-13 10:44:28,2024-06-12 10:06:04,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0920,USR21B5659C,reportes_regulatorios; instalacion_software,153,Solucionada,Media,Cerrada,2025-04-30 13:39:16,2025-04-29 16:19:57,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0921,USR2E0CB942,software_analisis; microsoft_365,78,Solucionada,Baja,Cerrada,2024-09-16 02:59:19,2024-09-12 08:52:29,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0922,USRC63F5FC5,reportes_regulatorios; instalacion_software,105,Solucionada,Baja,Cerrada,2024-10-14 18:07:19,2024-10-12 08:39:34,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0923,USR9ACE2FC1,mfa_authenticator; contrasena_desbloqueo,181,Solucionada,Media,Cerrada,2025-05-21 12:20:11,2025-05-20 15:59:20,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0924,USR935C4D59,erp_corporativo; instalacion_software,194,Solucionada,Baja,Cerrada,2024-09-19 11:01:42,2024-09-17 12:00:47,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0925,USRBB927120,correo_outlook,57,Solucionada,Critica,Cerrada,2024-10-15 21:21:23,2024-10-15 15:35:33,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0926,USR2BE6F638,correo_outlook,151,Solucionada,Critica,Cerrada,2025-03-14 19:53:39,2025-03-14 17:45:51,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0927,USR3FEDC06D,software_analisis; correo_outlook,312,Solucionada,Media,Cerrada,2025-04-23 13:01:35,2025-04-15 10:52:23,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0928,USRDF916E79,correo_outlook,304,Cerrada fuera de plazo,Critica,Cerrada,2024-12-20 13:45:18,2024-12-20 11:40:34,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0929,USRA9483903,perifericos,133,Solucionada,Baja,Cerrada,2024-06-20 17:08:28,2024-06-20 09:43:09,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0930,USR5A2035AD,microsoft_365; hardware_pc; instalacion_software,293,Solucionada,Alta,Cerrada,2024-11-09 22:30:08,2024-10-24 11:29:12,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0931,USRC4E5F70B,reportes_regulatorios; hardware_pc; instalacion_software,103,Solucionada,Media,Cerrada,2025-02-05 17:09:05,2025-02-05 09:32:22,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0932,USR4BCEB648,correo_outlook; microsoft_365; hardware_pc; perifericos; instalacion_software,1469,Solucionada,Alta,Cerrada,2024-12-17 11:24:39,2024-12-13 16:00:08,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0933,USR52F53F6E,hardware_pc; perifericos,56,Solucionada,Media,Cerrada,2024-05-29 14:43:13,2024-05-29 07:02:11,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0934,USREDF6B189,accesos_permisos; correo_outlook,290,Solucionada,Media,Cerrada,2025-05-12 13:20:38,2025-05-08 12:33:05,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0935,USRAB5805EB,software_analisis; hardware_pc; licenciamiento,81,Solucionada,Baja,Cerrada,2024-06-27 09:07:03,2024-06-26 10:43:34,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0936,USR223C5493,vpn; red_wifi,149,Solucionada,Media,Cerrada,2024-07-23 17:09:04,2024-07-23 09:57:28,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0937,USRCE5DE37D,accesos_permisos; reportes_regulatorios,190,Solucionada,Baja,Cerrada,2024-06-07 07:16:42,2024-06-06 09:57:54,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0938,USREC8BCE1F,microsoft_365,175,Solucionada,Media,Cerrada,2025-05-01 16:49:59,2025-05-01 08:57:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0939,USRFE4942BE,correo_outlook; microsoft_365; onedrive_sharepoint; hardware_pc,341,Solucionada,Critica,Cerrada,2025-03-24 16:03:16,2025-03-24 10:40:52,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0940,USR038083C1,acceso_remoto; contrasena_desbloqueo; correo_outlook; hardware_pc,495,Solucionada,Critica,Cerrada,2024-08-12 16:08:49,2024-08-12 10:30:15,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0941,USRD7BA54A1,microsoft_365,245,Solucionada,Media,Cerrada,2024-06-13 11:39:41,2024-06-12 12:41:38,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0942,USR0130B0CA,ingreso; vpn; acceso_remoto; contrasena_desbloqueo; accesos_permisos; correo_outlook; hardware_pc; instalacion_software,443,Solucionada,Baja,Cerrada,2024-08-28 07:39:42,2024-08-22 10:42:10,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0943,USRF14AEB04,hardware_pc,100,Solucionada,Media,Cerrada,2024-07-24 11:01:20,2024-07-23 12:01:54,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0944,USR9A60B429,mfa_authenticator,138,Solucionada,Baja,Cerrada,2024-07-31 16:45:29,2024-07-31 08:01:21,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0945,USR0FCBD2B9,hardware_pc,324,Solucionada,Media,Cerrada,2024-08-16 13:09:43,2024-08-15 16:22:52,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0946,USRF3276A80,contrasena_desbloqueo,177,Cerrada fuera de plazo,Media,Cerrada,2024-07-01 15:36:35,2024-07-01 08:08:37,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0947,USR6BCD10DE,microsoft_365,195,Solucionada,Media,Cerrada,2024-07-30 15:30:22,2024-07-29 16:33:50,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0948,USR62257992,mfa_authenticator; accesos_permisos,39,Solucionada,Alta,Cerrada,2024-11-29 16:00:39,2024-11-28 16:24:20,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0949,USR573718DD,correo_outlook,118,Solucionada,Critica,Cerrada,2024-10-09 18:03:32,2024-10-08 10:47:39,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0950,USRD9CE27E0,contrasena_desbloqueo,125,Solucionada,Media,Cerrada,2024-08-05 15:49:43,2024-08-05 08:08:51,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0951,USRDAB37926,ingreso; mfa_authenticator; accesos_permisos; hardware_pc,297,Solucionada,Media,Cerrada,2024-06-28 16:59:52,2024-06-28 08:57:40,Selfservice,Mesa de Ayuda N1,AGT_01
+TKT-0952,USRDF826D73,correo_outlook; hardware_pc; instalacion_software; seguridad_intune,392,Solucionada,Media,Cerrada,2024-06-30 18:03:14,2024-06-20 13:54:23,Correo electronico,Mesa de Ayuda N1,AGT_01

@@ -111,53 +111,10 @@ La anonimización reduce el riesgo, pero no equivale a una garantía absoluta de
 
 Conceptualmente, la capa Silver contiene el dataset limpio y la Gold se materializa mediante las métricas agregadas de `src/metrics.py` y las visualizaciones de `src/app.py`. No hay duplicación de la lógica de negocio en la capa de presentación.
 
-## Hallazgos observados
-
-Las cifras siguientes proceden del Parquet incluido en el repositorio: **1.024 tickets**, radicados entre **2025-11-20** y **2026-11-20**.
-
-| Indicador | Resultado |
-|---|---:|
-| Tickets cerrados | 1.011 |
-| Backlog al corte | 13 |
-| Cumplimiento SLA | 90.01% |
-| Tickets cerrados fuera de SLA | 101 |
-| Solicitantes únicos | 361 |
-| Tickets creados en horario laboral | 95.12% |
-
-### Onboarding/Offboarding es el principal foco de riesgo
-
-La categoría **Onboarding/Offboarding** representa:
-
-- **94 tickets**, equivalentes al **9.18%** del volumen;
-- **27 de 101 vencimientos**, equivalentes al **26.73%** de todos los incumplimientos;
-- un cumplimiento SLA de **70.97%** entre los tickets cerrados.
-
-Es decir, aporta casi una décima parte de la demanda, pero más de una cuarta parte de los vencimientos. No es la categoría con mayor volumen —esa es Identidad, Accesos y MFA, con 212 tickets—, sino la que requiere la mayor atención relativa.
-
-**Implicación operativa:** priorizar el diseño de flujos estándar para altas, bajas, paz y salvo y backups; definir responsables y dependencias entre equipos; y medir por separado los tiempos de espera frente al tiempo de resolución técnica.
-
-### El riesgo está concentrado en pocos procesos
-
-Las cinco categorías más demandadas acumulan el **83.89%** de los tickets. Aun así, el cumplimiento global de **90.01%** oculta diferencias importantes por categoría:
-
-| Categoría | Tickets | SLA | Vencidos | Participación en vencimientos |
-|---|---:|---:|---:|---:|
-| Onboarding / Offboarding | 94 | 70.97% | 27 | 26.73% |
-| Correo y Microsoft 365 | 182 | 88.95% | 20 | 19.80% |
-| Identidad, Accesos y MFA | 212 | 91.26% | 18 | 17.82% |
-| Software Especializado | 172 | 91.18% | 15 | 14.85% |
-| Hardware y Periféricos | 181 | 93.37% | 12 | 11.88% |
-| Conectividad y VPN | 112 | 94.55% | 6 | 5.94% |
-
-**Lectura:** el promedio global no debe ser la única señal de salud. Una categoría puede cumplir el SLA mientras otra deteriora la experiencia de un proceso crítico.
-
-### La prioridad crítica necesita revisión
-
-Los tickets de prioridad crítica cerrados tienen **84.16%** de cumplimiento SLA, por debajo de los de prioridad alta (**86.49%**) y media (**93.27%**). Esto sugiere revisar el enrutamiento, la capacidad de respuesta y la definición de la prioridad crítica; no debe interpretarse como causalidad sin analizar tiempos parciales y dependencias.
 
 ### Alcance de los hallazgos
 
-Son resultados descriptivos del conjunto publicado, no pronósticos ni explicaciones causales. El último mes incluye 13 tickets abiertos, que no tienen resultado SLA y no entran en el numerador o denominador de cumplimiento. Las conclusiones deben recalcularse tras reemplazar el dataset.
+Son resultados descriptivos del conjunto publicado, no pronósticos ni explicaciones causales. El último mes incluye los tickets abiertos, que no tienen resultado SLA y no entran en el numerador o denominador de cumplimiento. Las conclusiones deben recalcularse tras reemplazar el dataset.
 
 ## Qué muestra el dashboard
 
